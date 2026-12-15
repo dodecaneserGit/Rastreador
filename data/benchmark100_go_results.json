@@ -1,0 +1,3864 @@
+[
+  {
+    "target": {
+      "id": "ES-UCM",
+      "name": "Universidad Complutense de Madrid",
+      "ip": "147.96.2.159",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4491,
+      "lon": -3.7267,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.4489,
+    "got_lon": -3.7297,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad Complutense de Madrid (Ciudad Universitaria)",
+    "got_ptr": "ucm.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.2548248678793746,
+    "duration_ms": 413,
+    "indicators": [
+      "PTR: ucm.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 2.2 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad Complutense de Madrid (Ciudad Universitaria) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UPM",
+      "name": "Universidad Politecnica de Madrid",
+      "ip": "138.100.200.6",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4468,
+      "lon": -3.7278,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.4497,
+    "got_lon": -3.7275,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad Politécnica de Madrid (Campus Moncloa)",
+    "got_ptr": "www.upm.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.32346296122453433,
+    "duration_ms": 350,
+    "indicators": [
+      "PTR: www.upm.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 13.2 km, ±19.8 km)",
+      "Ground-Truth Facility: Universidad Politécnica de Madrid (Campus Moncloa) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UAM",
+      "name": "Universidad Autonoma de Madrid",
+      "ip": "150.244.214.237",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.5453,
+      "lon": -3.6939,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.5466,
+    "got_lon": -3.6934,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad Autónoma de Madrid (Campus Cantoblanco)",
+    "got_ptr": "www.uam.es",
+    "got_anycast": false,
+    "precision_km": 0.55,
+    "error_km": 0.15060063927019443,
+    "duration_ms": 282,
+    "indicators": [
+      "PTR: www.uam.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 5.0 km, ±6.1 km)",
+      "Ground-Truth Facility: Universidad Autónoma de Madrid (Campus Cantoblanco) (±0.55 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-CSIC",
+      "name": "CSIC Madrid",
+      "ip": "161.111.4.182",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4414,
+      "lon": -3.6881,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.4407,
+    "got_lon": -3.6874,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "Csic",
+    "got_facility": "CSIC - Consejo Superior de Investigaciones Científicas",
+    "got_ptr": "olivo.csic.es",
+    "got_anycast": false,
+    "precision_km": 0.3,
+    "error_km": 0.09781515673746743,
+    "duration_ms": 210,
+    "indicators": [
+      "PTR: olivo.csic.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 3.3 km, ±5.0 km)",
+      "Ground-Truth Facility: CSIC - Consejo Superior de Investigaciones Científicas (±0.30 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UB",
+      "name": "Universitat de Barcelona",
+      "ip": "161.116.110.164",
+      "city": "Barcelona",
+      "country": "ES",
+      "lat": 41.3869,
+      "lon": 2.1636,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.388,
+    "got_lon": 2.167,
+    "got_city": "Barcelona",
+    "got_country": "ES",
+    "got_asn": 13041,
+    "got_as_org": "Consorci de Serveis Universitaris de Catalunya",
+    "got_anycast": false,
+    "precision_km": 1.8,
+    "error_km": 0.30889258430497557,
+    "duration_ms": 216,
+    "indicators": [
+      "GeoIP Consensus: 4/4 sources agreed (spread 1.8 km, ±5.0 km)",
+      "Postal Centroid [08007]: ±1.80 km"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UPC",
+      "name": "Universitat Politecnica de Catalunya",
+      "ip": "147.83.0.1",
+      "city": "Barcelona",
+      "country": "ES",
+      "lat": 41.3894,
+      "lon": 2.1133,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.3892,
+    "got_lon": 2.1134,
+    "got_city": "Barcelona",
+    "got_country": "ES",
+    "got_asn": 13041,
+    "got_as_org": "Consorci de Serveis Universitaris de Catalunya",
+    "got_facility": "Universitat Politècnica de Catalunya (Campus Nord)",
+    "got_ptr": "ns1.cpl.upc.edu",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.02375216265136995,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: ns1.cpl.upc.edu",
+      "GeoIP Consensus: 4/4 sources agreed (spread 7.1 km, ±8.5 km)",
+      "Ground-Truth Facility: Universitat Politècnica de Catalunya (Campus Nord) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UAB",
+      "name": "Universitat Autonoma de Barcelona",
+      "ip": "158.109.121.133",
+      "city": "Bellaterra",
+      "country": "ES",
+      "lat": 41.5008,
+      "lon": 2.1078,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.5005,
+    "got_lon": 2.109,
+    "got_city": "Cerdanyola del Vallès",
+    "got_country": "ES",
+    "got_asn": 13041,
+    "got_as_org": "Xiuab",
+    "got_facility": "Universitat Autònoma de Barcelona (Campus Bellaterra)",
+    "got_ptr": "www-balan.uab.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.10535563582651464,
+    "duration_ms": 117,
+    "indicators": [
+      "PTR: www-balan.uab.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 6.2 km, ±7.4 km)",
+      "Ground-Truth Facility: Universitat Autònoma de Barcelona (Campus Bellaterra) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UPF",
+      "name": "Universitat Pompeu Fabra",
+      "ip": "84.89.128.12",
+      "city": "Barcelona",
+      "country": "ES",
+      "lat": 41.3892,
+      "lon": 2.1897,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.3895,
+    "got_lon": 2.1932,
+    "got_city": "Barcelona",
+    "got_country": "ES",
+    "got_asn": 13041,
+    "got_as_org": "Consorci de Serveis Universitaris de Catalunya",
+    "got_facility": "Universitat Pompeu Fabra (Campus Ciutadella/Poblenou)",
+    "got_ptr": "ns1.upf.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.29387716917191953,
+    "duration_ms": 221,
+    "indicators": [
+      "PTR: ns1.upf.edu",
+      "GeoIP Consensus: 4/4 sources agreed (spread 0.1 km, ±5.0 km)",
+      "Ground-Truth Facility: Universitat Pompeu Fabra (Campus Ciutadella/Poblenou) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UV",
+      "name": "Universitat de Valencia",
+      "ip": "147.156.200.249",
+      "city": "Valencia",
+      "country": "ES",
+      "lat": 39.4789,
+      "lon": -0.3422,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 39.4795,
+    "got_lon": -0.3582,
+    "got_city": "Valencia",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universitat de València (Campus Blasco Ibáñez)",
+    "got_ptr": "www.uv.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 1.3748422958160438,
+    "duration_ms": 2122,
+    "indicators": [
+      "PTR: www.uv.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 3.0 km, ±5.0 km)",
+      "Ground-Truth Facility: Universitat de València (Campus Blasco Ibáñez) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UPV",
+      "name": "Universitat Politecnica de Valencia",
+      "ip": "158.42.248.88",
+      "city": "Valencia",
+      "country": "ES",
+      "lat": 39.4811,
+      "lon": -0.3408,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 39.4811,
+    "got_lon": -0.3429,
+    "got_city": "Valencia",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universitat Politècnica de València (Campus de Vera)",
+    "got_ptr": "dns1.cc.upv.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.18023053722907859,
+    "duration_ms": 176,
+    "indicators": [
+      "PTR: dns1.cc.upv.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 6.7 km, ±8.1 km)",
+      "Ground-Truth Facility: Universitat Politècnica de València (Campus de Vera) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-US",
+      "name": "Universidad de Sevilla",
+      "ip": "193.147.175.38",
+      "city": "Sevilla",
+      "country": "ES",
+      "lat": 37.3826,
+      "lon": -5.9912,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.3804,
+    "got_lon": -5.9912,
+    "got_city": "Sevilla",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Sevilla (Rectorado Fábrica de Tabacos)",
+    "got_ptr": "www.us.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.2446288386174591,
+    "duration_ms": 2125,
+    "indicators": [
+      "PTR: www.us.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 8.5 km, ±10.2 km)",
+      "Ground-Truth Facility: Universidad de Sevilla (Rectorado Fábrica de Tabacos) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UGR",
+      "name": "Universidad de Granada",
+      "ip": "150.214.204.10",
+      "city": "Granada",
+      "country": "ES",
+      "lat": 37.1856,
+      "lon": -3.6008,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.1852,
+    "got_lon": -3.6006,
+    "got_city": "Granada",
+    "got_country": "ES",
+    "got_asn": 198096,
+    "got_as_org": "Junta de Andalucia",
+    "got_facility": "Universidad de Granada (Hospital Real)",
+    "got_ptr": "dns.ugr.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.0478769010347513,
+    "duration_ms": 1301,
+    "indicators": [
+      "PTR: dns.ugr.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 1.3 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Granada (Hospital Real) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UMA",
+      "name": "Universidad de Malaga",
+      "ip": "150.214.40.97",
+      "city": "Malaga",
+      "country": "ES",
+      "lat": 36.7158,
+      "lon": -4.4767,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 36.7166,
+    "got_lon": -4.4786,
+    "got_city": "Málaga",
+    "got_country": "ES",
+    "got_asn": 198096,
+    "got_as_org": "Junta de Andalucia",
+    "got_facility": "Universidad de Málaga (Campus de Teatinos)",
+    "got_ptr": "ccuma.sci.uma.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.19129694338382477,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: ccuma.sci.uma.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 0.3 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Málaga (Campus de Teatinos) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UNIZAR",
+      "name": "Universidad de Zaragoza",
+      "ip": "155.210.12.9",
+      "city": "Zaragoza",
+      "country": "ES",
+      "lat": 41.6423,
+      "lon": -0.8997,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.6425,
+    "got_lon": -0.9015,
+    "got_city": "Zaragoza",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Zaragoza (Campus San Francisco)",
+    "got_ptr": "ns.unizar.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.15121829030149814,
+    "duration_ms": 117,
+    "indicators": [
+      "PTR: ns.unizar.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 33.8 km, ±40.6 km)",
+      "Ground-Truth Facility: Universidad de Zaragoza (Campus San Francisco) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-EHU",
+      "name": "Universidad del Pais Vasco (EHU)",
+      "ip": "158.227.0.65",
+      "city": "Leioa",
+      "country": "ES",
+      "lat": 43.3312,
+      "lon": -2.9686,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 43.3308,
+    "got_lon": -2.9692,
+    "got_city": "Bilbao",
+    "got_country": "ES",
+    "got_asn": 15488,
+    "got_as_org": "Universidad del Pais Vasco - Euskal Herriko Unibertsitatea",
+    "got_facility": "Universidad del País Vasco / Euskal Herriko Unibertsitatea",
+    "got_ptr": "www.ehu.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.06582896541074655,
+    "duration_ms": 220,
+    "indicators": [
+      "PTR: www.ehu.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 33.6 km, ±40.3 km)",
+      "Ground-Truth Facility: Universidad del País Vasco / Euskal Herriko Unibertsitatea (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-USC",
+      "name": "Universidade de Santiago de Compostela",
+      "ip": "193.144.75.9",
+      "city": "Santiago de Compostela",
+      "country": "ES",
+      "lat": 42.8758,
+      "lon": -8.5542,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.879,
+    "got_lon": -8.5448,
+    "got_city": "Santiago de Compostela",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Santiago de Compostela (Colexio de San Xerome)",
+    "got_ptr": "secus.usc.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.8445722940117287,
+    "duration_ms": 120,
+    "indicators": [
+      "PTR: secus.usc.es",
+      "GeoIP Consensus: 2/4 sources agreed (spread 0.2 km, ±12.0 km)",
+      "Ground-Truth Facility: Universidad de Santiago de Compostela (Colexio de San Xerome) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UNIOVI",
+      "name": "Universidad de Oviedo",
+      "ip": "156.35.233.101",
+      "city": "Oviedo",
+      "country": "ES",
+      "lat": 43.3619,
+      "lon": -5.8475,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 43.3619,
+    "got_lon": -5.8494,
+    "got_city": "Oviedo",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Oviedo (Edificio Histórico)",
+    "got_ptr": "www.uniovi.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.15360018673296177,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: www.uniovi.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 0.5 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Oviedo (Edificio Histórico) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-USAL",
+      "name": "Universidad de Salamanca",
+      "ip": "212.128.131.17",
+      "city": "Salamanca",
+      "country": "ES",
+      "lat": 40.9616,
+      "lon": -5.6672,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.9616,
+    "got_lon": -5.6698,
+    "got_city": "Salamanca",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "Universidad de Salamanca",
+    "got_facility": "Universidad de Salamanca (Campus Canalejas/Unamuno)",
+    "got_ptr": "www.usal.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.2183187484604245,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: www.usal.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 2.2 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Salamanca (Campus Canalejas/Unamuno) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UVA",
+      "name": "Universidad de Valladolid",
+      "ip": "157.88.18.190",
+      "city": "Valladolid",
+      "country": "ES",
+      "lat": 41.6528,
+      "lon": -4.7214,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.6517,
+    "got_lon": -4.7212,
+    "got_city": "Valladolid",
+    "got_country": "ES",
+    "got_asn": 44593,
+    "got_as_org": "Fundacion Centro de Supercomputacion de Castilla y Leon",
+    "got_facility": "Universidad de Valladolid (Palacio de Santa Cruz)",
+    "got_ptr": "ns1.uva.es",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.12343798112042609,
+    "duration_ms": 216,
+    "indicators": [
+      "PTR: ns1.uva.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 2.0 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Valladolid (Palacio de Santa Cruz) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UM",
+      "name": "Universidad de Murcia",
+      "ip": "155.54.1.10",
+      "city": "Murcia",
+      "country": "ES",
+      "lat": 38.0197,
+      "lon": -1.1708,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 38.0195,
+    "got_lon": -1.1712,
+    "got_city": "Murcia",
+    "got_country": "ES",
+    "got_asn": 34511,
+    "got_as_org": "Fundacion Integra",
+    "got_facility": "Universidad de Murcia (Campus de Espinardo)",
+    "got_ptr": "dns.um.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.041501283442209935,
+    "duration_ms": 221,
+    "indicators": [
+      "PTR: dns.um.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 33.8 km, ±40.6 km)",
+      "Ground-Truth Facility: Universidad de Murcia (Campus de Espinardo) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UA",
+      "name": "Universidad de Alicante",
+      "ip": "193.145.235.30",
+      "city": "Alicante",
+      "country": "ES",
+      "lat": 38.3847,
+      "lon": -0.5131,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 38.3435841,
+    "got_lon": -0.48199675,
+    "got_city": "Alicante",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 5.315614474045063,
+    "duration_ms": 111,
+    "indicators": [
+      "GeoIP Consensus: 2/4 sources agreed (spread 0.2 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UIB",
+      "name": "Universitat de les Illes Balears",
+      "ip": "130.206.33.1",
+      "city": "Palma",
+      "country": "ES",
+      "lat": 39.6378,
+      "lon": 2.6461,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 39.56723406896551,
+    "got_lon": 2.6492321379310346,
+    "got_city": "Palma",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 7.8511606778271545,
+    "duration_ms": 109,
+    "indicators": [
+      "GeoIP Consensus: 3/4 sources agreed (spread 0.2 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UNICAN",
+      "name": "Universidad de Cantabria",
+      "ip": "193.144.180.5",
+      "city": "Santander",
+      "country": "ES",
+      "lat": 43.4719,
+      "lon": -3.8006,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 43.4797,
+    "got_lon": -3.8016,
+    "got_city": "Santander",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Cantabria (Campus Las Llamas)",
+    "got_ptr": "siv011.unican.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.8710658094666212,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: siv011.unican.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 0.4 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Cantabria (Campus Las Llamas) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UNAV",
+      "name": "Universidad de Navarra",
+      "ip": "159.237.3.20",
+      "city": "Pamplona",
+      "country": "ES",
+      "lat": 42.8014,
+      "lon": -1.6606,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.81475305,
+    "got_lon": -1.646307175,
+    "got_city": "Pamplona",
+    "got_country": "ES",
+    "got_asn": 198878,
+    "got_as_org": "Universidad de Navarra",
+    "got_ptr": "dns.unav.es",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.8878721706378438,
+    "duration_ms": 220,
+    "indicators": [
+      "PTR: dns.unav.es",
+      "GeoIP Consensus: 4/4 sources agreed (spread 1.5 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UCO",
+      "name": "Universidad de Cordoba",
+      "ip": "150.214.110.212",
+      "city": "Cordoba",
+      "country": "ES",
+      "lat": 37.8844,
+      "lon": -4.7794,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.9157,
+    "got_lon": -4.7231,
+    "got_city": "Jaén",
+    "got_country": "ES",
+    "got_asn": 198096,
+    "got_as_org": "Junta de Andalucia",
+    "got_facility": "Universidad de Córdoba (Campus de Rabanales)",
+    "got_ptr": "www.uco.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 6.042813891249418,
+    "duration_ms": 1122,
+    "indicators": [
+      "PTR: www.uco.es",
+      "GeoIP Consensus: 3/4 sources agreed (spread 0.4 km, ±5.0 km)",
+      "Ground-Truth Facility: Universidad de Córdoba (Campus de Rabanales) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UNEX",
+      "name": "Universidad de Extremadura",
+      "ip": "158.49.128.66",
+      "city": "Badajoz",
+      "country": "ES",
+      "lat": 38.8836,
+      "lon": -7.0075,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 38.87789442857143,
+    "got_lon": -6.970603714285715,
+    "got_city": "Badajoz",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_ptr": "virtual128-66.unex.es",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 3.2561523404711172,
+    "duration_ms": 2502,
+    "indicators": [
+      "PTR: virtual128-66.unex.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UDC",
+      "name": "Universidade da Coruna",
+      "ip": "193.144.53.84",
+      "city": "A Coruna",
+      "country": "ES",
+      "lat": 43.3328,
+      "lon": -8.4106,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 43.37255752631579,
+    "got_lon": -8.402684210526315,
+    "got_city": "A Coruna",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 4.466924973113709,
+    "duration_ms": 108,
+    "indicators": [
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.6 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UVIGO",
+      "name": "Universidade de Vigo",
+      "ip": "193.146.32.86",
+      "city": "Vigo",
+      "country": "ES",
+      "lat": 42.1697,
+      "lon": -8.6878,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.1698,
+    "got_lon": -8.6853,
+    "got_city": "Vigo",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidade de Vigo (Campus As Lagoas)",
+    "got_ptr": "dns1.uvigo.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.20633267804376842,
+    "duration_ms": 118,
+    "indicators": [
+      "PTR: dns1.uvigo.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 10.8 km, ±16.3 km)",
+      "Ground-Truth Facility: Universidade de Vigo (Campus As Lagoas) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UAL",
+      "name": "Universidad de Almeria",
+      "ip": "193.147.117.17",
+      "city": "Almeria",
+      "country": "ES",
+      "lat": 36.8294,
+      "lon": -2.4044,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 39.4739,
+    "got_lon": -0.3797,
+    "got_city": "Valencia",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_ptr": "dpdware.ual.es",
+    "got_anycast": false,
+    "precision_km": 250,
+    "error_km": 343.21309610721875,
+    "duration_ms": 118,
+    "indicators": [
+      "PTR: dpdware.ual.es",
+      "GeoIP Single/Dispersed: 3 source(s) (±250.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-ESPANIX",
+      "name": "ESpanix Madrid IXP",
+      "ip": "195.95.153.42",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4361,
+      "lon": -3.6214,
+      "category": "ES-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.44642066666667,
+    "got_lon": -3.6772810000000002,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 215424,
+    "got_as_org": "ASOCIACION ESPANIX",
+    "got_ptr": "mad1srv3.espanix.net",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 4.866310363271442,
+    "duration_ms": 116,
+    "indicators": [
+      "PTR: mad1srv3.espanix.net",
+      "IATA Metro Code in PTR: MAD (Madrid)",
+      "GeoIP Consensus: 3/3 sources agreed (spread 4.0 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-ROA",
+      "name": "Real Instituto y Observatorio de la Armada",
+      "ip": "150.214.94.5",
+      "city": "San Fernando",
+      "country": "ES",
+      "lat": 36.4644,
+      "lon": -6.2056,
+      "category": "ES-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.38281295238096,
+    "got_lon": -5.973183380952381,
+    "got_city": "Sevilla",
+    "got_country": "ES",
+    "got_asn": 198096,
+    "got_as_org": "Junta de Andalucia",
+    "got_ptr": "hora.roa.es",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 104.19165827101853,
+    "duration_ms": 115,
+    "indicators": [
+      "PTR: hora.roa.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-IAC",
+      "name": "Instituto de Astrofisica de Canarias",
+      "ip": "161.72.1.80",
+      "city": "La Laguna",
+      "country": "ES",
+      "lat": 28.4744,
+      "lon": -16.3081,
+      "category": "ES-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 28.4731,
+    "got_lon": -16.3094,
+    "got_city": "Las Palmas de Gran Canaria",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Instituto de Astrofísica de Canarias (Sede Central)",
+    "got_ptr": "www.iac.es",
+    "got_anycast": false,
+    "precision_km": 0.3,
+    "error_km": 0.19246261979446241,
+    "duration_ms": 217,
+    "indicators": [
+      "PTR: www.iac.es",
+      "GeoIP Single/Dispersed: 3 source(s) (±250.0 km)",
+      "Ground-Truth Facility: Instituto de Astrofísica de Canarias (Sede Central) (±0.30 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-BSC",
+      "name": "Barcelona Supercomputing Center",
+      "ip": "84.88.52.35",
+      "city": "Barcelona",
+      "country": "ES",
+      "lat": 41.3894,
+      "lon": 2.1161,
+      "category": "ES-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.3891,
+    "got_lon": 2.1158,
+    "got_city": "Barcelona",
+    "got_country": "ES",
+    "got_asn": 13041,
+    "got_as_org": "Consorci de Serveis Universitaris de Catalunya",
+    "got_facility": "Barcelona Supercomputing Center (Torre Girona)",
+    "got_ptr": "capdecreus.bsc.es",
+    "got_anycast": false,
+    "precision_km": 0.25,
+    "error_km": 0.041702804184857785,
+    "duration_ms": 202,
+    "indicators": [
+      "PTR: capdecreus.bsc.es",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.1 km, ±5.0 km)",
+      "Ground-Truth Facility: Barcelona Supercomputing Center (Torre Girona) (±0.25 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-CIEMAT",
+      "name": "CIEMAT Madrid",
+      "ip": "130.206.12.35",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4561,
+      "lon": -3.7261,
+      "category": "ES-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.4568,
+    "got_lon": -3.7328,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "CIEMAT Centro de Investigaciones Energéticas",
+    "got_ptr": "heraweb.ciemat.es",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.5721934468375413,
+    "duration_ms": 141,
+    "indicators": [
+      "PTR: heraweb.ciemat.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)",
+      "Ground-Truth Facility: CIEMAT Centro de Investigaciones Energéticas (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CH-CERN",
+      "name": "CERN Geneva",
+      "ip": "137.138.16.5",
+      "city": "Geneva",
+      "country": "CH",
+      "lat": 46.233,
+      "lon": 6.0557,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 46.233,
+    "got_lon": 6.0557,
+    "got_city": "Geneva",
+    "got_country": "CH",
+    "got_asn": 513,
+    "got_as_org": "CERN - European Organization for Nuclear Research",
+    "got_facility": "CERN - European Organization for Nuclear Research",
+    "got_ptr": "ip-dns-1.cern.ch",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0,
+    "duration_ms": 2119,
+    "indicators": [
+      "PTR: ip-dns-1.cern.ch",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)",
+      "Ground-Truth Facility: CERN - European Organization for Nuclear Research (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CH-ETHZ",
+      "name": "ETH Zurich",
+      "ip": "129.132.98.8",
+      "city": "Zurich",
+      "country": "CH",
+      "lat": 47.3763,
+      "lon": 8.5476,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 47.3763,
+    "got_lon": 8.5481,
+    "got_city": "Zurich",
+    "got_country": "CH",
+    "got_asn": 559,
+    "got_as_org": "SWITCH",
+    "got_facility": "ETH Zürich - Eidgenössische Technische Hochschule",
+    "got_ptr": "ns1.ethz.ch",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.037649512073404154,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: ns1.ethz.ch",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.3 km, ±5.0 km)",
+      "Ground-Truth Facility: ETH Zürich - Eidgenössische Technische Hochschule (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NL-RIPE",
+      "name": "RIPE NCC Amsterdam",
+      "ip": "193.0.11.24",
+      "city": "Amsterdam",
+      "country": "NL",
+      "lat": 52.3758,
+      "lon": 4.9016,
+      "category": "EU-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.37401333333334,
+    "got_lon": 4.889694333333333,
+    "got_city": "Amsterdam",
+    "got_country": "NL",
+    "got_asn": 3333,
+    "got_as_org": "Reseaux IP Europeens Network Coordination Centre (RIPE NCC)",
+    "got_ptr": "ftp.ripe.net",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.832259572047538,
+    "duration_ms": 2227,
+    "indicators": [
+      "PTR: ftp.ripe.net",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.1 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NL-TUDELFT",
+      "name": "TU Delft",
+      "ip": "130.161.180.1",
+      "city": "Delft",
+      "country": "NL",
+      "lat": 52.002,
+      "lon": 4.3736,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 51.9989,
+    "got_lon": 4.3736,
+    "got_city": "Delft",
+    "got_country": "NL",
+    "got_asn": 1128,
+    "got_as_org": "SURF B.V.",
+    "got_facility": "Delft University of Technology (TU Delft Aula)",
+    "got_ptr": "ns1.tudelft.nl",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.34470427259851383,
+    "duration_ms": 1221,
+    "indicators": [
+      "PTR: ns1.tudelft.nl",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)",
+      "Ground-Truth Facility: Delft University of Technology (TU Delft Aula) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NL-UTWENTE",
+      "name": "University of Twente",
+      "ip": "130.89.149.20",
+      "city": "Enschede",
+      "country": "NL",
+      "lat": 52.2392,
+      "lon": 6.8564,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.22493873333334,
+    "got_lon": 6.883841,
+    "got_city": "Enschede",
+    "got_country": "NL",
+    "got_asn": 1133,
+    "got_as_org": "University Twente",
+    "got_ptr": "ftp.snt.utwente.nl",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 2.450951569411631,
+    "duration_ms": 1220,
+    "indicators": [
+      "PTR: ftp.snt.utwente.nl",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.6 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GB-OXFORD",
+      "name": "University of Oxford",
+      "ip": "129.67.1.190",
+      "city": "Oxford",
+      "country": "GB",
+      "lat": 51.7548,
+      "lon": -1.2544,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 51.7589,
+    "got_lon": -1.2587,
+    "got_city": "Oxford",
+    "got_country": "GB",
+    "got_asn": 786,
+    "got_as_org": "Jisc Services Limited",
+    "got_facility": "University of Oxford (Wellington Square / IT Services)",
+    "got_ptr": "auth0.dns.ox.ac.uk",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.5435447341922568,
+    "duration_ms": 1123,
+    "indicators": [
+      "PTR: auth0.dns.ox.ac.uk",
+      "GeoIP Consensus: 2/3 sources agreed (spread 3.0 km, ±12.0 km)",
+      "Ground-Truth Facility: University of Oxford (Wellington Square / IT Services) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GB-IMPERIAL",
+      "name": "Imperial College London",
+      "ip": "155.198.142.80",
+      "city": "London",
+      "country": "GB",
+      "lat": 51.4988,
+      "lon": -0.1749,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 51.455080900000006,
+    "got_lon": -0.16840213333333334,
+    "got_city": "London",
+    "got_country": "GB",
+    "got_asn": 786,
+    "got_as_org": "Jisc Services Limited",
+    "got_ptr": "ns0.ic.ac.uk",
+    "got_anycast": false,
+    "precision_km": 23.2,
+    "error_km": 4.882126458385638,
+    "duration_ms": 124,
+    "indicators": [
+      "PTR: ns0.ic.ac.uk",
+      "GeoIP Consensus: 3/3 sources agreed (spread 15.5 km, ±23.2 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GB-EDINBURGH",
+      "name": "University of Edinburgh",
+      "ip": "129.215.166.13",
+      "city": "Edinburgh",
+      "country": "GB",
+      "lat": 55.9445,
+      "lon": -3.1892,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 55.95737990000001,
+    "got_lon": -3.234954933333334,
+    "got_city": "Edinburgh",
+    "got_country": "GB",
+    "got_asn": 786,
+    "got_as_org": "Jisc Services Limited",
+    "got_ptr": "cancer.ucs.ed.ac.uk",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.188385955851956,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: cancer.ucs.ed.ac.uk",
+      "GeoIP Consensus: 3/3 sources agreed (spread 4.1 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GB-MANCHESTER",
+      "name": "University of Manchester",
+      "ip": "130.88.1.1",
+      "city": "Manchester",
+      "country": "GB",
+      "lat": 53.4668,
+      "lon": -2.2339,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 53.477707933333335,
+    "got_lon": -2.2353399,
+    "got_city": "Manchester",
+    "got_country": "GB",
+    "got_asn": 786,
+    "got_as_org": "Jisc Services Limited",
+    "got_ptr": "ns1.manchester.ac.uk",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.216644954310939,
+    "duration_ms": 124,
+    "indicators": [
+      "PTR: ns1.manchester.ac.uk",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.9 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-TUM",
+      "name": "Technical University of Munich",
+      "ip": "129.187.19.183",
+      "city": "Munich",
+      "country": "DE",
+      "lat": 48.1497,
+      "lon": 11.5679,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 48.26726186666667,
+    "got_lon": 11.666187733333333,
+    "got_city": "Garching",
+    "got_country": "DE",
+    "got_asn": 12816,
+    "got_as_org": "Leibniz-Rechenzentrum",
+    "got_ptr": "dns1.lrz.de",
+    "got_anycast": false,
+    "precision_km": 24.5,
+    "error_km": 14.964367416333136,
+    "duration_ms": 222,
+    "indicators": [
+      "PTR: dns1.lrz.de",
+      "GeoIP Consensus: 3/3 sources agreed (spread 16.3 km, ±24.5 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-RWTH",
+      "name": "RWTH Aachen University",
+      "ip": "134.130.4.9",
+      "city": "Aachen",
+      "country": "DE",
+      "lat": 50.7783,
+      "lon": 6.0604,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 50.76800313333334,
+    "got_lon": 6.072937066666667,
+    "got_city": "Aachen",
+    "got_country": "DE",
+    "got_asn": 47610,
+    "got_as_org": "RWTH Aachen University",
+    "got_ptr": "zs1.rz.rwth-aachen.de",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.4450383773937372,
+    "duration_ms": 220,
+    "indicators": [
+      "PTR: zs1.rz.rwth-aachen.de",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.8 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-FAU",
+      "name": "FAU Erlangen-Nuremberg",
+      "ip": "131.188.12.211",
+      "city": "Erlangen",
+      "country": "DE",
+      "lat": 49.5983,
+      "lon": 11.0044,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 49.54765216666667,
+    "got_lon": 11.020238733333334,
+    "got_city": "Erlangen",
+    "got_country": "DE",
+    "got_asn": 680,
+    "got_as_org": "Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
+    "got_ptr": "ftp.rrze.uni-erlangen.de",
+    "got_anycast": false,
+    "precision_km": 16.8,
+    "error_km": 5.746420189235972,
+    "duration_ms": 220,
+    "indicators": [
+      "PTR: ftp.rrze.uni-erlangen.de",
+      "GeoIP Consensus: 3/3 sources agreed (spread 11.2 km, ±16.8 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-TUBERLIN",
+      "name": "Technical University of Berlin",
+      "ip": "141.23.73.70",
+      "city": "Berlin",
+      "country": "DE",
+      "lat": 52.5125,
+      "lon": 13.3269,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.52084996666667,
+    "got_lon": 13.3868109,
+    "got_city": "Berlin",
+    "got_country": "DE",
+    "got_asn": 680,
+    "got_as_org": "Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.",
+    "got_ptr": "stellenticket.tu-berlin.de",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 4.158867484516576,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: stellenticket.tu-berlin.de",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.9 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "FR-SORBONNE",
+      "name": "Sorbonne Universite Paris",
+      "ip": "134.157.0.129",
+      "city": "Paris",
+      "country": "FR",
+      "lat": 48.8472,
+      "lon": 2.3574,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 48.84131423333334,
+    "got_lon": 2.353393566666667,
+    "got_city": "Paris",
+    "got_country": "FR",
+    "got_asn": 1307,
+    "got_as_org": "RENATER",
+    "got_ptr": "shiva.jussieu.fr",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.7171362247415093,
+    "duration_ms": 2502,
+    "indicators": [
+      "PTR: shiva.jussieu.fr",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.2 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "FR-INRIA",
+      "name": "INRIA Rocquencourt",
+      "ip": "128.93.162.123",
+      "city": "Le Chesnay",
+      "country": "FR",
+      "lat": 48.8364,
+      "lon": 2.1047,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 48.854124233333344,
+    "got_lon": 2.348983566666667,
+    "got_city": "Paris",
+    "got_country": "FR",
+    "got_asn": 2200,
+    "got_as_org": "RENATER",
+    "got_ptr": "dsi-ha-lb-dmz1.inria.fr",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 17.98420046978451,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: dsi-ha-lb-dmz1.inria.fr",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.2 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "FR-IRCAM",
+      "name": "IRCAM Paris",
+      "ip": "129.102.1.40",
+      "city": "Paris",
+      "country": "FR",
+      "lat": 48.8597,
+      "lon": 2.3514,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 48.85340604761905,
+    "got_lon": 2.3488050952380957,
+    "got_city": "Paris",
+    "got_country": "FR",
+    "got_asn": 2200,
+    "got_as_org": "RENATER",
+    "got_ptr": "sw01.ircam.fr",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.7251472829771268,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: sw01.ircam.fr",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.9 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "IT-POLIMI",
+      "name": "Politecnico di Milano",
+      "ip": "131.175.187.72",
+      "city": "Milan",
+      "country": "IT",
+      "lat": 45.4781,
+      "lon": 9.2273,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 45.467855,
+    "got_lon": 9.190715,
+    "got_city": "Milan",
+    "got_country": "IT",
+    "got_asn": 137,
+    "got_as_org": "Consortium GARR",
+    "got_ptr": "www.polimi.it",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 3.0717638145432704,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: www.polimi.it",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.5 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "IT-UNIBO",
+      "name": "Universita di Bologna",
+      "ip": "137.204.24.208",
+      "city": "Bologna",
+      "country": "IT",
+      "lat": 44.4968,
+      "lon": 11.3526,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 44.493805190476195,
+    "got_lon": 11.33872261904762,
+    "got_city": "Bologna",
+    "got_country": "IT",
+    "got_asn": 137,
+    "got_as_org": "Consortium GARR",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 1.1499729011105415,
+    "duration_ms": 2501,
+    "indicators": [
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "BE-KULEUVEN",
+      "name": "KU Leuven",
+      "ip": "134.58.64.12",
+      "city": "Leuven",
+      "country": "BE",
+      "lat": 50.8796,
+      "lon": 4.7009,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 50.8778,
+    "got_lon": 4.7003,
+    "got_city": "Leuven",
+    "got_country": "BE",
+    "got_asn": 2611,
+    "got_as_org": "BELNET",
+    "got_facility": "KU Leuven (Katholieke Universiteit Leuven)",
+    "got_ptr": "www.kuleuven.be",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.20452981303663556,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: www.kuleuven.be",
+      "GeoIP Consensus: 3/3 sources agreed (spread 25.2 km, ±30.2 km)",
+      "Ground-Truth Facility: KU Leuven (Katholieke Universiteit Leuven) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "SE-KTH",
+      "name": "KTH Royal Institute of Technology",
+      "ip": "130.237.72.246",
+      "city": "Stockholm",
+      "country": "SE",
+      "lat": 59.3498,
+      "lon": 18.0706,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 59.311903666666666,
+    "got_lon": 18.015482633333335,
+    "got_city": "Stockholm",
+    "got_country": "SE",
+    "got_asn": 1653,
+    "got_as_org": "Vetenskapsradet / SUNET",
+    "got_ptr": "a.ns.kth.se",
+    "got_anycast": false,
+    "precision_km": 10.1,
+    "error_km": 5.246872854295204,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: a.ns.kth.se",
+      "GeoIP Consensus: 3/3 sources agreed (spread 8.4 km, ±10.1 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "SE-SUNET",
+      "name": "SUNET / Lysator Linkoping",
+      "ip": "130.236.254.253",
+      "city": "Linkoping",
+      "country": "SE",
+      "lat": 58.3978,
+      "lon": 15.5761,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 58.4124171,
+    "got_lon": 15.6237503,
+    "got_city": "Linköping",
+    "got_country": "SE",
+    "got_asn": 2843,
+    "got_as_org": "Linkopings universitet",
+    "got_ptr": "ftp.lysator.liu.se",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.216752504426997,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: ftp.lysator.liu.se",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.5 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "FI-HELSINKI",
+      "name": "University of Helsinki",
+      "ip": "128.214.248.132",
+      "city": "Helsinki",
+      "country": "FI",
+      "lat": 60.1695,
+      "lon": 24.9499,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 60.17259576666667,
+    "got_lon": 24.938386633333337,
+    "got_city": "Helsinki",
+    "got_country": "FI",
+    "got_asn": 1741,
+    "got_as_org": "CSC - Tieteen tietotekniikan keskus Oy",
+    "got_ptr": "ns-secondary.funet.fi",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.7238871197263633,
+    "duration_ms": 224,
+    "indicators": [
+      "PTR: ns-secondary.funet.fi",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.9 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "AT-UNIVIE",
+      "name": "University of Vienna",
+      "ip": "78.104.144.2",
+      "city": "Vienna",
+      "country": "AT",
+      "lat": 48.2131,
+      "lon": 16.3601,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 48.208496952380955,
+    "got_lon": 16.372089285714285,
+    "got_city": "Vienna",
+    "got_country": "AT",
+    "got_asn": 1853,
+    "got_as_org": "ACONET",
+    "got_ptr": "ns1.univie.ac.at",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.0252942466372217,
+    "duration_ms": 2221,
+    "indicators": [
+      "PTR: ns1.univie.ac.at",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.7 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CZ-MUNI",
+      "name": "Masaryk University Brno",
+      "ip": "147.251.4.33",
+      "city": "Brno",
+      "country": "CZ",
+      "lat": 49.1991,
+      "lon": 16.6054,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 49.195237733333336,
+    "got_lon": 16.606067433333333,
+    "got_city": "Brno",
+    "got_country": "CZ",
+    "got_asn": 2852,
+    "got_as_org": "CESNET z.s.p.o.",
+    "got_ptr": "ns.ics.muni.cz",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.4321939766353363,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns.ics.muni.cz",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "PL-UW",
+      "name": "University of Warsaw",
+      "ip": "193.0.94.133",
+      "city": "Warsaw",
+      "country": "PL",
+      "lat": 52.2403,
+      "lon": 21.0186,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.22651886666666,
+    "got_lon": 21.0034829,
+    "got_city": "Warsaw",
+    "got_country": "PL",
+    "got_asn": 8890,
+    "got_as_org": "University of Warsaw",
+    "got_ptr": "ns1.uw.edu.pl",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.846096331898964,
+    "duration_ms": 121,
+    "indicators": [
+      "PTR: ns1.uw.edu.pl",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.6 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "PT-UPORTO",
+      "name": "Universidade do Porto",
+      "ip": "193.137.55.30",
+      "city": "Porto",
+      "country": "PT",
+      "lat": 41.1469,
+      "lon": -8.6158,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.1477276,
+    "got_lon": -8.612758900000001,
+    "got_city": "Porto",
+    "got_country": "PT",
+    "got_asn": 1930,
+    "got_as_org": "Fundacao para a Ciencia e a Tecnologia, I.P.",
+    "got_ptr": "ns1.up.pt",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.27075605104173084,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns1.up.pt",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.4 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "PT-IST",
+      "name": "Instituto Superior Tecnico Lisboa",
+      "ip": "193.136.128.1",
+      "city": "Lisbon",
+      "country": "PT",
+      "lat": 38.7369,
+      "lon": -9.1387,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 38.724135600000004,
+    "got_lon": -9.146811,
+    "got_city": "Lisbon",
+    "got_country": "PT",
+    "got_asn": 1930,
+    "got_as_org": "Fundacao para a Ciencia e a Tecnologia, I.P.",
+    "got_ptr": "ns1.tecnico.ulisboa.pt",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.5841492251088003,
+    "duration_ms": 118,
+    "indicators": [
+      "PTR: ns1.tecnico.ulisboa.pt",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.7 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GR-NTUA",
+      "name": "National Technical University of Athens",
+      "ip": "147.102.226.148",
+      "city": "Athens",
+      "country": "GR",
+      "lat": 37.9781,
+      "lon": 23.7836,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.98390586666667,
+    "got_lon": 23.730063299999998,
+    "got_city": "Athens",
+    "got_country": "GR",
+    "got_asn": 3323,
+    "got_as_org": "National Technical University of Athens",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 4.736453337218542,
+    "duration_ms": 1269,
+    "indicators": [
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.5 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DK-KU",
+      "name": "University of Copenhagen",
+      "ip": "192.38.110.174",
+      "city": "Copenhagen",
+      "country": "DK",
+      "lat": 55.6805,
+      "lon": 12.5724,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 55.71544646666666,
+    "got_lon": 12.505426900000002,
+    "got_city": "Gladsaxe",
+    "got_country": "DK",
+    "got_asn": 1835,
+    "got_as_org": "Forskningsnettet - Danish network for Research and Education",
+    "got_ptr": "ns1.ku.dk",
+    "got_anycast": false,
+    "precision_km": 6.9,
+    "error_km": 5.719563119615026,
+    "duration_ms": 2121,
+    "indicators": [
+      "PTR: ns1.ku.dk",
+      "GeoIP Consensus: 3/3 sources agreed (spread 5.8 km, ±6.9 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-MIT",
+      "name": "MIT Cambridge",
+      "ip": "18.0.72.3",
+      "city": "Cambridge",
+      "country": "US",
+      "lat": 42.3601,
+      "lon": -71.0942,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.3616,
+    "got_lon": -71.0906,
+    "got_city": "Cambridge",
+    "got_country": "US",
+    "got_asn": 3,
+    "got_as_org": "Massachusetts Institute of Technology",
+    "got_facility": "Massachusetts Institute of Technology (Ray \u0026 Maria Stata Center)",
+    "got_ptr": "bitsy.mit.edu",
+    "got_anycast": false,
+    "precision_km": 0.3,
+    "error_km": 0.33957477170634937,
+    "duration_ms": 1220,
+    "indicators": [
+      "PTR: bitsy.mit.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.5 km, ±5.0 km)",
+      "Ground-Truth Facility: Massachusetts Institute of Technology (Ray \u0026 Maria Stata Center) (±0.30 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-HARVARD",
+      "name": "Harvard University",
+      "ip": "128.103.200.35",
+      "city": "Cambridge",
+      "country": "US",
+      "lat": 42.377,
+      "lon": -71.1167,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.377,
+    "got_lon": -71.1167,
+    "got_city": "Boston",
+    "got_country": "US",
+    "got_asn": 1742,
+    "got_as_org": "Harvard University",
+    "got_facility": "Harvard University (Massachusetts Hall \u0026 Yard)",
+    "got_ptr": "ext-dns-1.harvard.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0,
+    "duration_ms": 2255,
+    "indicators": [
+      "PTR: ext-dns-1.harvard.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 4.1 km, ±5.0 km)",
+      "Ground-Truth Facility: Harvard University (Massachusetts Hall \u0026 Yard) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-STANFORD",
+      "name": "Stanford University",
+      "ip": "171.64.7.115",
+      "city": "Stanford",
+      "country": "US",
+      "lat": 37.4275,
+      "lon": -122.1697,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.43,
+    "got_lon": -122.1733,
+    "got_city": "San Jose",
+    "got_country": "US",
+    "got_asn": 32,
+    "got_as_org": "Stanford University",
+    "got_facility": "Stanford University (Gates Computer Science Building)",
+    "got_ptr": "argus.stanford.edu",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.42228766857168454,
+    "duration_ms": 1237,
+    "indicators": [
+      "PTR: argus.stanford.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 37.2 km, ±44.6 km)",
+      "Ground-Truth Facility: Stanford University (Gates Computer Science Building) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-BERKELEY",
+      "name": "UC Berkeley",
+      "ip": "128.32.136.3",
+      "city": "Berkeley",
+      "country": "US",
+      "lat": 37.8719,
+      "lon": -122.2585,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.8756,
+    "got_lon": -122.2588,
+    "got_city": "Berkeley",
+    "got_country": "US",
+    "got_asn": 25,
+    "got_as_org": "University of California at Berkeley",
+    "got_facility": "University of California, Berkeley (Soda Hall)",
+    "got_ptr": "adns1.berkeley.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.41226302660911485,
+    "duration_ms": 116,
+    "indicators": [
+      "PTR: adns1.berkeley.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 10.9 km, ±16.4 km)",
+      "Ground-Truth Facility: University of California, Berkeley (Soda Hall) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-CMU",
+      "name": "Carnegie Mellon University",
+      "ip": "128.2.42.52",
+      "city": "Pittsburgh",
+      "country": "US",
+      "lat": 40.4433,
+      "lon": -79.9436,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.4444,
+    "got_lon": -79.943,
+    "got_city": "Pittsburgh",
+    "got_country": "US",
+    "got_asn": 9,
+    "got_as_org": "Carnegie Mellon University",
+    "got_facility": "Carnegie Mellon University (Gates Center)",
+    "got_ptr": "www-cmu-prod-vip.andrew.cmu.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.1324343529818412,
+    "duration_ms": 243,
+    "indicators": [
+      "PTR: www-cmu-prod-vip.andrew.cmu.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.4 km, ±5.0 km)",
+      "Ground-Truth Facility: Carnegie Mellon University (Gates Center) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-CORNELL",
+      "name": "Cornell University",
+      "ip": "192.35.82.53",
+      "city": "Ithaca",
+      "country": "US",
+      "lat": 42.4534,
+      "lon": -76.4735,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.4534,
+    "got_lon": -76.4735,
+    "got_city": "Ithaca",
+    "got_country": "US",
+    "got_asn": 26,
+    "got_as_org": "Cornell University",
+    "got_facility": "Cornell University (Ithaca Central Campus)",
+    "got_ptr": "dns.cit.cornell.edu",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0,
+    "duration_ms": 220,
+    "indicators": [
+      "PTR: dns.cit.cornell.edu",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)",
+      "Ground-Truth Facility: Cornell University (Ithaca Central Campus) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UMICH",
+      "name": "University of Michigan",
+      "ip": "192.12.80.214",
+      "city": "Ann Arbor",
+      "country": "US",
+      "lat": 42.278,
+      "lon": -83.7382,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 42.278,
+    "got_lon": -83.7382,
+    "got_city": "Detroit",
+    "got_country": "US",
+    "got_asn": 36375,
+    "got_as_org": "University of Michigan",
+    "got_facility": "University of Michigan (North Campus / Central)",
+    "got_ptr": "ns-bin-arbl-1-2022.umnet.umich.edu",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0,
+    "duration_ms": 2502,
+    "indicators": [
+      "PTR: ns-bin-arbl-1-2022.umnet.umich.edu",
+      "GeoIP Single/Dispersed: 3 source(s) (±250.0 km)",
+      "Ground-Truth Facility: University of Michigan (North Campus / Central) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UIUC",
+      "name": "University of Illinois Urbana-Champaign",
+      "ip": "130.126.2.100",
+      "city": "Urbana",
+      "country": "US",
+      "lat": 40.102,
+      "lon": -88.2272,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.1138,
+    "got_lon": -88.2249,
+    "got_city": "Champaign",
+    "got_country": "US",
+    "got_asn": 38,
+    "got_as_org": "University of Illinois",
+    "got_facility": "University of Illinois Urbana-Champaign (Siebel Center)",
+    "got_ptr": "dns1.illinois.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 1.3266001446827271,
+    "duration_ms": 119,
+    "indicators": [
+      "PTR: dns1.illinois.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.9 km, ±5.0 km)",
+      "Ground-Truth Facility: University of Illinois Urbana-Champaign (Siebel Center) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UTEXAS",
+      "name": "University of Texas at Austin",
+      "ip": "128.83.185.40",
+      "city": "Austin",
+      "country": "US",
+      "lat": 30.2849,
+      "lon": -97.7341,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 30.2861,
+    "got_lon": -97.7366,
+    "got_city": "Austin",
+    "got_country": "US",
+    "got_asn": 18,
+    "got_as_org": "University of Texas at Austin",
+    "got_facility": "University of Texas at Austin (Gates Dell Complex)",
+    "got_ptr": "ns1.utexas.edu",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.27464138536003824,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns1.utexas.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.7 km, ±5.0 km)",
+      "Ground-Truth Facility: University of Texas at Austin (Gates Dell Complex) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-GATECH",
+      "name": "Georgia Tech",
+      "ip": "128.61.244.253",
+      "city": "Atlanta",
+      "country": "US",
+      "lat": 33.7756,
+      "lon": -84.3963,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 33.7773,
+    "got_lon": -84.3962,
+    "got_city": "Atlanta",
+    "got_country": "US",
+    "got_asn": 2637,
+    "got_as_org": "Georgia Institute of Technology",
+    "got_facility": "Georgia Institute of Technology (Klaus Advanced Computing)",
+    "got_ptr": "dns1.gatech.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.18925719998766125,
+    "duration_ms": 2222,
+    "indicators": [
+      "PTR: dns1.gatech.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 4.6 km, ±5.5 km)",
+      "Ground-Truth Facility: Georgia Institute of Technology (Klaus Advanced Computing) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-COLUMBIA",
+      "name": "Columbia University",
+      "ip": "128.59.1.1",
+      "city": "New York",
+      "country": "US",
+      "lat": 40.8075,
+      "lon": -73.9626,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.8075,
+    "got_lon": -73.9626,
+    "got_city": "New York City",
+    "got_country": "US",
+    "got_asn": 14,
+    "got_as_org": "Columbia University",
+    "got_facility": "Columbia University (Low Memorial Library)",
+    "got_ptr": "ext-ns1.columbia.edu",
+    "got_anycast": false,
+    "precision_km": 0.3,
+    "error_km": 0,
+    "duration_ms": 1260,
+    "indicators": [
+      "PTR: ext-ns1.columbia.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 6.9 km, ±8.3 km)",
+      "Ground-Truth Facility: Columbia University (Low Memorial Library) (±0.30 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UCLA",
+      "name": "UCLA Los Angeles",
+      "ip": "192.35.225.7",
+      "city": "Los Angeles",
+      "country": "US",
+      "lat": 34.0689,
+      "lon": -118.4452,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 34.05221652380952,
+    "got_lon": -118.24369152380952,
+    "got_city": "Los Angeles",
+    "got_country": "US",
+    "got_asn": 52,
+    "got_as_org": "University of California, Los Angeles",
+    "got_ptr": "ns1.dns.ucla.edu",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 18.655224023334224,
+    "duration_ms": 1220,
+    "indicators": [
+      "PTR: ns1.dns.ucla.edu",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-OSUOSL",
+      "name": "Oregon State University OSL",
+      "ip": "140.211.166.134",
+      "city": "Corvallis",
+      "country": "US",
+      "lat": 44.5646,
+      "lon": -123.262,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 44.720060000000004,
+    "got_lon": -123.2547,
+    "got_city": "Monmouth",
+    "got_country": "US",
+    "got_asn": 3701,
+    "got_as_org": "University of Oregon",
+    "got_ptr": "ftp-osl.osuosl.org",
+    "got_anycast": false,
+    "precision_km": 26.3,
+    "error_km": 17.29600865348677,
+    "duration_ms": 293,
+    "indicators": [
+      "PTR: ftp-osl.osuosl.org",
+      "IATA Metro Code in PTR: OSL (Oslo)",
+      "GeoIP Consensus: 2/3 sources agreed (spread 17.6 km, ±26.3 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UMD",
+      "name": "University of Maryland",
+      "ip": "128.8.74.3",
+      "city": "College Park",
+      "country": "US",
+      "lat": 38.9869,
+      "lon": -76.9426,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 38.95778070000001,
+    "got_lon": -76.99906686666667,
+    "got_city": "College Park",
+    "got_country": "US",
+    "got_asn": 27,
+    "got_as_org": "University of Maryland",
+    "got_ptr": "ns1.umd.edu",
+    "got_anycast": false,
+    "precision_km": 9.2,
+    "error_km": 5.857721268507351,
+    "duration_ms": 1222,
+    "indicators": [
+      "PTR: ns1.umd.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 7.7 km, ±9.2 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CA-UTORONTO",
+      "name": "University of Toronto",
+      "ip": "128.100.100.129",
+      "city": "Toronto",
+      "country": "CA",
+      "lat": 43.6629,
+      "lon": -79.3957,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 43.675029333333335,
+    "got_lon": -79.38776396666667,
+    "got_city": "Toronto",
+    "got_country": "CA",
+    "got_asn": 239,
+    "got_as_org": "University of Toronto",
+    "got_ptr": "ns1.utoronto.ca",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.4921415067114747,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns1.utoronto.ca",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.6 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CA-MCGILL",
+      "name": "McGill University",
+      "ip": "132.206.44.69",
+      "city": "Montreal",
+      "country": "CA",
+      "lat": 45.5048,
+      "lon": -73.5772,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 45.4603145,
+    "got_lon": -73.74092526666668,
+    "got_city": "Montreal",
+    "got_country": "CA",
+    "got_asn": 15318,
+    "got_as_org": "McGill University",
+    "got_ptr": "pens1.mcgill.ca",
+    "got_anycast": false,
+    "precision_km": 27.6,
+    "error_km": 13.689255722579276,
+    "duration_ms": 233,
+    "indicators": [
+      "PTR: pens1.mcgill.ca",
+      "GeoIP Consensus: 3/3 sources agreed (spread 18.4 km, ±27.6 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CA-UBC",
+      "name": "University of British Columbia",
+      "ip": "142.103.1.1",
+      "city": "Vancouver",
+      "country": "CA",
+      "lat": 49.2606,
+      "lon": -123.246,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 49.35481993333334,
+    "got_lon": -123.08270323333335,
+    "got_city": "Vancouver",
+    "got_country": "CA",
+    "got_asn": 393249,
+    "got_as_org": "University of British Columbia",
+    "got_ptr": "dns3.ubc.ca",
+    "got_anycast": false,
+    "precision_km": 33.6,
+    "error_km": 15.808855068625249,
+    "duration_ms": 120,
+    "indicators": [
+      "PTR: dns3.ubc.ca",
+      "GeoIP Consensus: 3/3 sources agreed (spread 22.4 km, ±33.6 km)",
+      "Facility candidate 'Columbia University (Low Memorial Library)' rejected (3899 km from GeoIP consensus)"
+    ]
+  },
+  {
+    "target": {
+      "id": "MX-UNAM",
+      "name": "UNAM Mexico City",
+      "ip": "132.248.108.221",
+      "city": "Mexico City",
+      "country": "MX",
+      "lat": 19.3322,
+      "lon": -99.187,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 19.3910119,
+    "got_lon": -99.14725616666668,
+    "got_city": "Mexico City",
+    "got_country": "MX",
+    "got_asn": 278,
+    "got_as_org": "Universidad Nacional Autonoma de Mexico",
+    "got_ptr": "ns1.unam.mx",
+    "got_anycast": false,
+    "precision_km": 10.2,
+    "error_km": 7.755635751597145,
+    "duration_ms": 217,
+    "indicators": [
+      "PTR: ns1.unam.mx",
+      "GeoIP Consensus: 3/3 sources agreed (spread 8.5 km, ±10.2 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "BR-USP",
+      "name": "Universidade de Sao Paulo",
+      "ip": "200.144.235.134",
+      "city": "Sao Paulo",
+      "country": "BR",
+      "lat": -23.5614,
+      "lon": -46.7308,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -23.52817380952381,
+    "got_lon": -46.7618189047619,
+    "got_city": "Barueri",
+    "got_country": "BR",
+    "got_asn": 28571,
+    "got_as_org": "UNIVERSIDADE DE SAO PAULO",
+    "got_anycast": false,
+    "precision_km": 19.5,
+    "error_km": 4.862938820485098,
+    "duration_ms": 900,
+    "indicators": [
+      "GeoIP Consensus: 2/3 sources agreed (spread 13.0 km, ±19.5 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "BR-UNICAMP",
+      "name": "UNICAMP Campinas",
+      "ip": "143.106.2.2",
+      "city": "Campinas",
+      "country": "BR",
+      "lat": -22.8184,
+      "lon": -47.0647,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -22.84726816666667,
+    "got_lon": -47.13040853333334,
+    "got_city": "Campinas",
+    "got_country": "BR",
+    "got_asn": 53187,
+    "got_as_org": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+    "got_ptr": "ns1.unicamp.br",
+    "got_anycast": false,
+    "precision_km": 33.7,
+    "error_km": 7.459882701971349,
+    "duration_ms": 217,
+    "indicators": [
+      "PTR: ns1.unicamp.br",
+      "GeoIP Consensus: 3/3 sources agreed (spread 22.5 km, ±33.7 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CL-UCHILE",
+      "name": "Universidad de Chile",
+      "ip": "200.89.70.3",
+      "city": "Santiago",
+      "country": "CL",
+      "lat": -33.4443,
+      "lon": -70.6509,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -33.455473966666666,
+    "got_lon": -70.64987886666667,
+    "got_city": "Santiago",
+    "got_country": "CL",
+    "got_asn": 23140,
+    "got_as_org": "Universidad de Chile",
+    "got_ptr": "ns1.uchile.cl",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.2460950055373725,
+    "duration_ms": 1218,
+    "indicators": [
+      "PTR: ns1.uchile.cl",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.5 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "JP-WIDE",
+      "name": "WIDE Project Tokyo",
+      "ip": "203.178.139.57",
+      "city": "Tokyo",
+      "country": "JP",
+      "lat": 35.6581,
+      "lon": 139.7414,
+      "category": "AP-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 35.677609200000006,
+    "got_lon": 139.64952486666667,
+    "got_city": "Tokyo",
+    "got_country": "JP",
+    "got_asn": 2500,
+    "got_as_org": "WIDE Project",
+    "got_ptr": "www.wide.ad.jp",
+    "got_anycast": false,
+    "precision_km": 11.3,
+    "error_km": 8.578449081665681,
+    "duration_ms": 2120,
+    "indicators": [
+      "PTR: www.wide.ad.jp",
+      "GeoIP Consensus: 3/3 sources agreed (spread 9.4 km, ±11.3 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "JP-JAIST",
+      "name": "JAIST Ishikawa",
+      "ip": "150.65.7.130",
+      "city": "Nomi",
+      "country": "JP",
+      "lat": 36.4444,
+      "lon": 136.5928,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 36.426785233333334,
+    "got_lon": 136.556773,
+    "got_city": "Nomi",
+    "got_country": "JP",
+    "got_asn": 17932,
+    "got_as_org": "Japan Advanced Institute of Science and Technology",
+    "got_ptr": "ftp.jaist.ac.jp",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.7714399994394276,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: ftp.jaist.ac.jp",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.4 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "KR-KAIST",
+      "name": "KAIST Daejeon",
+      "ip": "210.117.237.2",
+      "city": "Daejeon",
+      "country": "KR",
+      "lat": 36.3721,
+      "lon": 127.3604,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 36.35598257894737,
+    "got_lon": 127.37473094736843,
+    "got_city": "Daejeon",
+    "got_country": "KR",
+    "got_asn": 152671,
+    "got_as_org": "SPARCS",
+    "got_ptr": "ftp.kaist.ac.kr",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 2.2042078801761833,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: ftp.kaist.ac.kr",
+      "GeoIP Consensus: 2/3 sources agreed (spread 1.3 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "KR-SNU",
+      "name": "Seoul National University",
+      "ip": "147.46.80.1",
+      "city": "Seoul",
+      "country": "KR",
+      "lat": 37.4599,
+      "lon": 126.9519,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 37.56810183333334,
+    "got_lon": 126.96268960000002,
+    "got_city": "Seoul",
+    "got_country": "KR",
+    "got_asn": 9488,
+    "got_as_org": "Seoul National University",
+    "got_ptr": "ercc.snu.ac.kr",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 12.069072034105519,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: ercc.snu.ac.kr",
+      "GeoIP Consensus: 3/3 sources agreed (spread 3.3 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "SG-NUS",
+      "name": "National University of Singapore",
+      "ip": "137.132.123.4",
+      "city": "Singapore",
+      "country": "SG",
+      "lat": 1.2966,
+      "lon": 103.7764,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 1.2966,
+    "got_lon": 103.7764,
+    "got_city": "Singapore",
+    "got_country": "SG",
+    "got_asn": 7472,
+    "got_as_org": "NUS Information Technology",
+    "got_facility": "National University of Singapore (Kent Ridge)",
+    "got_ptr": "ns1.nus.edu.sg",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns1.nus.edu.sg",
+      "GeoIP Consensus: 3/3 sources agreed (spread 5.1 km, ±6.1 km)",
+      "Ground-Truth Facility: National University of Singapore (Kent Ridge) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "HK-HKU",
+      "name": "University of Hong Kong",
+      "ip": "147.8.2.3",
+      "city": "Hong Kong",
+      "country": "HK",
+      "lat": 22.283,
+      "lon": 114.1371,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 22.278309857142858,
+    "got_lon": 114.17469471428572,
+    "got_city": "Hong Kong",
+    "got_country": "HK",
+    "got_asn": 4528,
+    "got_as_org": "The University of Hong Kong",
+    "got_ptr": "ns1.hku.hk",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.903225649619479,
+    "duration_ms": 268,
+    "indicators": [
+      "PTR: ns1.hku.hk",
+      "GeoIP Consensus: 3/3 sources agreed (spread 2.5 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "TW-NTU",
+      "name": "National Taiwan University",
+      "ip": "140.112.8.116",
+      "city": "Taipei",
+      "country": "TW",
+      "lat": 25.0173,
+      "lon": 121.5398,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 25.046635733333336,
+    "got_lon": 121.52882643333334,
+    "got_city": "Taipei",
+    "got_country": "TW",
+    "got_asn": 17716,
+    "got_as_org": "National Taiwan University",
+    "got_ptr": "www.ntu.edu.tw",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.4442533137926166,
+    "duration_ms": 119,
+    "indicators": [
+      "PTR: www.ntu.edu.tw",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.8 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CN-TSINGHUA",
+      "name": "Tsinghua University",
+      "ip": "166.111.8.30",
+      "city": "Beijing",
+      "country": "CN",
+      "lat": 40,
+      "lon": 116.3267,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 39.90750142857143,
+    "got_lon": 116.39721333333333,
+    "got_city": "Beijing",
+    "got_country": "CN",
+    "got_asn": 4538,
+    "got_as_org": "China Education and Research Network Center",
+    "got_ptr": "dns.tsinghua.edu.cn",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 11.912761098513409,
+    "duration_ms": 107,
+    "indicators": [
+      "PTR: dns.tsinghua.edu.cn",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CN-USTC",
+      "name": "USTC Hefei",
+      "ip": "202.38.95.110",
+      "city": "Hefei",
+      "country": "CN",
+      "lat": 31.8381,
+      "lon": 117.2692,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 31.222200000000004,
+    "got_lon": 121.4581,
+    "got_city": "Shanghai",
+    "got_country": "CN",
+    "got_asn": 4538,
+    "got_as_org": "China Education and Research Network Center",
+    "got_ptr": "mirrors.ustc.edu.cn",
+    "got_anycast": false,
+    "precision_km": 250,
+    "error_km": 402.85400864830217,
+    "duration_ms": 219,
+    "indicators": [
+      "PTR: mirrors.ustc.edu.cn",
+      "GeoIP Single/Dispersed: 3 source(s) (±250.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "IN-IITB",
+      "name": "IIT Bombay",
+      "ip": "103.21.125.129",
+      "city": "Mumbai",
+      "country": "IN",
+      "lat": 19.1334,
+      "lon": 72.9133,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 19.073764315789475,
+    "got_lon": 72.88402542105264,
+    "got_city": "Mumbai",
+    "got_country": "IN",
+    "got_asn": 132423,
+    "got_as_org": "Powai",
+    "got_ptr": "dns1.iitb.ac.in",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 7.309848377925064,
+    "duration_ms": 118,
+    "indicators": [
+      "PTR: dns1.iitb.ac.in",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.2 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "AU-UNIMELB",
+      "name": "University of Melbourne",
+      "ip": "203.21.130.1",
+      "city": "Melbourne",
+      "country": "AU",
+      "lat": -37.7983,
+      "lon": 144.961,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -37.81378923809524,
+    "got_lon": 144.9633090952381,
+    "got_city": "Melbourne",
+    "got_country": "AU",
+    "got_asn": 10148,
+    "got_as_org": "The University of Melbourne, Melbourne, Victoria",
+    "got_ptr": "edns-266.unimelb.edu.au",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 1.7342306321031595,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: edns-266.unimelb.edu.au",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "AU-ANU",
+      "name": "Australian National University",
+      "ip": "150.203.1.10",
+      "city": "Canberra",
+      "country": "AU",
+      "lat": -35.2777,
+      "lon": 149.1185,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -35.2777,
+    "got_lon": 149.1185,
+    "got_city": "Canberra",
+    "got_country": "AU",
+    "got_asn": 7575,
+    "got_as_org": "Australian Academic and Research Network (AARNet)",
+    "got_facility": "Australian National University (Acton Campus)",
+    "got_ptr": "ns1.anu.edu.au",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ns1.anu.edu.au",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.1 km, ±5.0 km)",
+      "Ground-Truth Facility: Australian National University (Acton Campus) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NZ-AUCKLAND",
+      "name": "University of Auckland",
+      "ip": "130.216.190.29",
+      "city": "Auckland",
+      "country": "NZ",
+      "lat": -36.8523,
+      "lon": 174.7691,
+      "category": "AP-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -36.84908133333334,
+    "got_lon": 174.76469533333332,
+    "got_city": "Auckland",
+    "got_country": "NZ",
+    "got_asn": 9431,
+    "got_as_org": "The University of Auckland",
+    "got_ptr": "ib-dns-int-190.net.auckland.ac.nz",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.5307476617441509,
+    "duration_ms": 2502,
+    "indicators": [
+      "PTR: ib-dns-int-190.net.auckland.ac.nz",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "IL-TECHNION",
+      "name": "Technion Haifa",
+      "ip": "132.68.1.9",
+      "city": "Haifa",
+      "country": "IL",
+      "lat": 32.7775,
+      "lon": 35.0217,
+      "category": "MEA-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 32.81688086666667,
+    "got_lon": 34.9985418,
+    "got_city": "Haifa",
+    "got_country": "IL",
+    "got_asn": 378,
+    "got_as_org": "IUCC - Israel InterUniversity Computation Center",
+    "got_ptr": "ns.technion.ac.il",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 4.884738959527903,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: ns.technion.ac.il",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.0 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ZA-UCT",
+      "name": "University of Cape Town",
+      "ip": "137.158.159.192",
+      "city": "Cape Town",
+      "country": "ZA",
+      "lat": -33.9577,
+      "lon": 18.4612,
+      "category": "MEA-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -33.92227396666667,
+    "got_lon": 18.420116833333335,
+    "got_city": "Cape Town",
+    "got_country": "ZA",
+    "got_asn": 36982,
+    "got_as_org": "University of Cape Town",
+    "got_ptr": "lib.uct.ac.za",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 5.46632603312266,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: lib.uct.ac.za",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.1 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-ULL",
+      "name": "Universidad de La Laguna",
+      "ip": "193.145.100.5",
+      "city": "San Cristobal de La Laguna",
+      "country": "ES",
+      "lat": 28.4818,
+      "lon": -16.3198,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 28.4815,
+    "got_lon": -16.3175,
+    "got_city": "La Laguna",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de La Laguna (Campus Central)",
+    "got_ptr": "w4.stic.ull.es",
+    "got_anycast": false,
+    "precision_km": 0.45,
+    "error_km": 0.22725672000382932,
+    "duration_ms": 2500,
+    "indicators": [
+      "PTR: w4.stic.ull.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.7 km, ±12.0 km)",
+      "Ground-Truth Facility: Universidad de La Laguna (Campus Central) (±0.45 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-ULPGC",
+      "name": "Universidad de Las Palmas de Gran Canaria",
+      "ip": "193.145.138.146",
+      "city": "Las Palmas de Gran Canaria",
+      "country": "ES",
+      "lat": 28.0725,
+      "lon": -15.4519,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 28.0722,
+    "got_lon": -15.4525,
+    "got_city": "Las Palmas de Gran Canaria",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "Universidad de Las Palmas de Gran Canaria (Campus Tafira)",
+    "got_ptr": "www2.ulpgc.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.06766259538732404,
+    "duration_ms": 1694,
+    "indicators": [
+      "PTR: www2.ulpgc.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.3 km, ±12.0 km)",
+      "Ground-Truth Facility: Universidad de Las Palmas de Gran Canaria (Campus Tafira) (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-UJI",
+      "name": "Universitat Jaume I",
+      "ip": "150.128.98.233",
+      "city": "Castellon de la Plana",
+      "country": "ES",
+      "lat": 39.9942,
+      "lon": -0.0689,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.21081868421054,
+    "got_lon": 0.02964605263157895,
+    "got_city": "Benlloch",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_ptr": "dc-uji-5.uji.es",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 25.50350983545301,
+    "duration_ms": 117,
+    "indicators": [
+      "PTR: dc-uji-5.uji.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.2 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "CH-EPFL",
+      "name": "EPFL Lausanne",
+      "ip": "128.178.211.3",
+      "city": "Lausanne",
+      "country": "CH",
+      "lat": 46.5191,
+      "lon": 6.5668,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 46.5191,
+    "got_lon": 6.5668,
+    "got_city": "Lausanne",
+    "got_country": "CH",
+    "got_asn": 559,
+    "got_as_org": "SWITCH",
+    "got_facility": "EPFL - École Polytechnique Fédérale de Lausanne",
+    "got_ptr": "ocp-its-prod-pub.epfl.ch",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: ocp-its-prod-pub.epfl.ch",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.9 km, ±5.0 km)",
+      "Ground-Truth Facility: EPFL - École Polytechnique Fédérale de Lausanne (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "GB-CAMBRIDGE",
+      "name": "University of Cambridge",
+      "ip": "128.232.0.19",
+      "city": "Cambridge",
+      "country": "GB",
+      "lat": 52.2053,
+      "lon": 0.1218,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.2053,
+    "got_lon": 0.1166,
+    "got_city": "Cambridge",
+    "got_country": "GB",
+    "got_asn": 786,
+    "got_as_org": "Jisc Services Limited",
+    "got_facility": "University of Cambridge (The Old Schools / IT)",
+    "got_ptr": "dns0.cl.cam.ac.uk",
+    "got_anycast": false,
+    "precision_km": 0.4,
+    "error_km": 0.3543489413659731,
+    "duration_ms": 123,
+    "indicators": [
+      "PTR: dns0.cl.cam.ac.uk",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.9 km, ±12.0 km)",
+      "Ground-Truth Facility: University of Cambridge (The Old Schools / IT) (±0.40 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-KIT",
+      "name": "Karlsruhe Institute of Technology",
+      "ip": "129.13.186.65",
+      "city": "Karlsruhe",
+      "country": "DE",
+      "lat": 49.0119,
+      "lon": 8.417,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 49.00857873333334,
+    "got_lon": 8.408192933333334,
+    "got_city": "Karlsruhe",
+    "got_country": "DE",
+    "got_asn": 34878,
+    "got_as_org": "Karlsruhe Institute of Technology",
+    "got_ptr": "ftp.scc.kit.edu",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.7409442612830659,
+    "duration_ms": 1220,
+    "indicators": [
+      "PTR: ftp.scc.kit.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.7 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "IT-GARR-BA",
+      "name": "Consortium GARR Mirror Bari",
+      "ip": "90.147.160.70",
+      "city": "Bari",
+      "country": "IT",
+      "lat": 41.1171,
+      "lon": 16.8719,
+      "category": "EU-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 41.11665173684211,
+    "got_lon": 16.86266,
+    "got_city": "Bari",
+    "got_country": "IT",
+    "got_asn": 137,
+    "got_as_org": "Consortium GARR",
+    "got_anycast": false,
+    "precision_km": 12,
+    "error_km": 0.7756462609426508,
+    "duration_ms": 1220,
+    "indicators": [
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.8 km, ±12.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NO-UIO",
+      "name": "University of Oslo",
+      "ip": "129.240.118.130",
+      "city": "Oslo",
+      "country": "NO",
+      "lat": 59.9399,
+      "lon": 10.7219,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 59.91288853333333,
+    "got_lon": 10.743938266666667,
+    "got_city": "Oslo",
+    "got_country": "NO",
+    "got_asn": 224,
+    "got_as_org": "Sikt - Kunnskapssektorens Tjenesteleverandor",
+    "got_ptr": "lb-w3d-prod-vip-vortex-www.uio.no",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 3.2448755510462646,
+    "duration_ms": 118,
+    "indicators": [
+      "PTR: lb-w3d-prod-vip-vortex-www.uio.no",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "NL-UVA",
+      "name": "University of Amsterdam",
+      "ip": "146.50.97.211",
+      "city": "Amsterdam",
+      "country": "NL",
+      "lat": 52.3558,
+      "lon": 4.9553,
+      "category": "EU-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.3622,
+    "got_lon": 4.9125,
+    "got_city": "Amsterdam",
+    "got_country": "NL",
+    "got_asn": 1124,
+    "got_as_org": "Universiteit van Amsterdam",
+    "got_facility": "University of Amsterdam (Roeterseiland / Science Park)",
+    "got_ptr": "fnwi-prd-web1.forux.nl",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 2.9923207303811297,
+    "duration_ms": 221,
+    "indicators": [
+      "PTR: fnwi-prd-web1.forux.nl",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.4 km, ±5.0 km)",
+      "Ground-Truth Facility: University of Amsterdam (Roeterseiland / Science Park) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-UWASH",
+      "name": "University of Washington",
+      "ip": "128.208.1.193",
+      "city": "Seattle",
+      "country": "US",
+      "lat": 47.6553,
+      "lon": -122.3035,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 47.6534,
+    "got_lon": -122.3059,
+    "got_city": "Seattle",
+    "got_country": "US",
+    "got_asn": 73,
+    "got_as_org": "University of Washington",
+    "got_facility": "University of Washington (Paul G. Allen Center)",
+    "got_ptr": "courses.cs.washington.edu",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.277398188083865,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: courses.cs.washington.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.4 km, ±5.0 km)",
+      "Ground-Truth Facility: University of Washington (Paul G. Allen Center) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-PRINCETON",
+      "name": "Princeton University",
+      "ip": "128.112.136.67",
+      "city": "Princeton",
+      "country": "US",
+      "lat": 40.3431,
+      "lon": -74.6551,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.343,
+    "got_lon": -74.6514,
+    "got_city": "Princeton",
+    "got_country": "US",
+    "got_asn": 88,
+    "got_as_org": "Princeton University",
+    "got_facility": "Princeton University (Nassau Hall)",
+    "got_anycast": false,
+    "precision_km": 0.35,
+    "error_km": 0.3137749993399114,
+    "duration_ms": 583,
+    "indicators": [
+      "GeoIP Consensus: 3/3 sources agreed (spread 11.6 km, ±17.4 km)",
+      "Ground-Truth Facility: Princeton University (Nassau Hall) (±0.35 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "US-CALTECH",
+      "name": "Caltech Pasadena",
+      "ip": "131.215.242.9",
+      "city": "Pasadena",
+      "country": "US",
+      "lat": 34.1377,
+      "lon": -118.1253,
+      "category": "AM-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 34.1377,
+    "got_lon": -118.1253,
+    "got_city": "Los Angeles",
+    "got_country": "US",
+    "got_asn": 31,
+    "got_as_org": "California Institute of Technology",
+    "got_facility": "California Institute of Technology (Beckman Institute)",
+    "got_ptr": "itsweb.caltech.edu",
+    "got_anycast": false,
+    "precision_km": 0.3,
+    "error_km": 0,
+    "duration_ms": 217,
+    "indicators": [
+      "PTR: itsweb.caltech.edu",
+      "GeoIP Consensus: 3/3 sources agreed (spread 5.9 km, ±7.1 km)",
+      "Ground-Truth Facility: California Institute of Technology (Beckman Institute) (±0.30 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "AU-APNIC",
+      "name": "APNIC Brisbane",
+      "ip": "203.119.102.40",
+      "city": "Brisbane",
+      "country": "AU",
+      "lat": -27.4792,
+      "lon": 153.0156,
+      "category": "AP-Infra",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": -27.468032366666666,
+    "got_lon": 153.02932606666667,
+    "got_city": "Brisbane",
+    "got_country": "AU",
+    "got_asn": 4608,
+    "got_as_org": "Asia Pacific Network Information Centre",
+    "got_ptr": "ftp.apnic.net",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 1.8373151916261112,
+    "duration_ms": 311,
+    "indicators": [
+      "PTR: ftp.apnic.net",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-HETZNER-FSN",
+      "name": "Hetzner Online Falkenstein",
+      "ip": "78.46.170.2",
+      "city": "Falkenstein",
+      "country": "DE",
+      "lat": 50.4779,
+      "lon": 12.3713,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 50.4789,
+    "got_lon": 12.3705,
+    "got_city": "Falkenstein",
+    "got_country": "DE",
+    "got_asn": 24940,
+    "got_as_org": "Hetzner Online GmbH",
+    "got_facility": "Hetzner Datacenter Park Falkenstein (FSN1)",
+    "got_ptr": "fsn1-speed.hetzner.com",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0.12477527418352534,
+    "duration_ms": 217,
+    "indicators": [
+      "PTR: fsn1-speed.hetzner.com",
+      "DC/Cloud Site Token in PTR: FSN1 (Falkenstein)",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.3 km, ±5.0 km)",
+      "Ground-Truth Facility: Hetzner Datacenter Park Falkenstein (FSN1) (±0.50 km)",
+      "Cloud/Datacenter provider match: 'hetzner'"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-HETZNER-NBG",
+      "name": "Hetzner Online Nuremberg",
+      "ip": "78.47.119.196",
+      "city": "Nuremberg",
+      "country": "DE",
+      "lat": 49.4521,
+      "lon": 11.0767,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 49.4312,
+    "got_lon": 11.0264,
+    "got_city": "Nuremberg",
+    "got_country": "DE",
+    "got_asn": 24940,
+    "got_as_org": "Hetzner Online GmbH",
+    "got_facility": "Hetzner Datacenter Park Nürnberg (NBG1)",
+    "got_ptr": "static.196.119.47.78.clients.your-server.de",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 4.315886929768187,
+    "duration_ms": 122,
+    "indicators": [
+      "PTR: static.196.119.47.78.clients.your-server.de",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.1 km, ±5.0 km)",
+      "Ground-Truth Facility: Hetzner Datacenter Park Nürnberg (NBG1) (±0.50 km)",
+      "Cloud/Datacenter provider match: 'hetzner'"
+    ]
+  },
+  {
+    "target": {
+      "id": "FI-HETZNER-HEL",
+      "name": "Hetzner Online Helsinki",
+      "ip": "95.217.255.81",
+      "city": "Helsinki",
+      "country": "FI",
+      "lat": 60.1699,
+      "lon": 24.9384,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 60.4072,
+    "got_lon": 25.0264,
+    "got_city": "Helsinki",
+    "got_country": "FI",
+    "got_asn": 24940,
+    "got_as_org": "Hetzner Online GmbH",
+    "got_facility": "Hetzner Datacenter Park Helsinki (HEL1)",
+    "got_ptr": "hel1-speed.hetzner.com",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 26.828546748092734,
+    "duration_ms": 119,
+    "indicators": [
+      "PTR: hel1-speed.hetzner.com",
+      "DC/Cloud Site Token in PTR: HEL1 (Helsinki)",
+      "GeoIP Consensus: 3/3 sources agreed (spread 0.2 km, ±5.0 km)",
+      "Ground-Truth Facility: Hetzner Datacenter Park Helsinki (HEL1) (±0.50 km)",
+      "Cloud/Datacenter provider match: 'hetzner'"
+    ]
+  },
+  {
+    "target": {
+      "id": "FR-OVH-RBX",
+      "name": "OVHcloud Roubaix",
+      "ip": "141.95.207.211",
+      "city": "Roubaix",
+      "country": "FR",
+      "lat": 50.6927,
+      "lon": 3.1778,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 50.6927,
+    "got_lon": 3.1778,
+    "got_city": "Roubaix",
+    "got_country": "FR",
+    "got_asn": 16276,
+    "got_as_org": "OVH SAS",
+    "got_facility": "OVHcloud Headquarters \u0026 Datacenter Campus Roubaix (RBX)",
+    "got_ptr": "rbx.proof.ovh.net",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 0,
+    "duration_ms": 119,
+    "indicators": [
+      "PTR: rbx.proof.ovh.net",
+      "DC/Cloud Site Token in PTR: RBX (Roubaix)",
+      "GeoIP Consensus: 2/3 sources agreed (spread 1.7 km, ±12.0 km)",
+      "Ground-Truth Facility: OVHcloud Headquarters \u0026 Datacenter Campus Roubaix (RBX) (±0.50 km)",
+      "Cloud/Datacenter provider match: 'ovh'"
+    ]
+  },
+  {
+    "target": {
+      "id": "DE-LEASEWEB-FRA",
+      "name": "Leaseweb Frankfurt",
+      "ip": "37.58.58.140",
+      "city": "Frankfurt",
+      "country": "DE",
+      "lat": 50.1109,
+      "lon": 8.6821,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 50.113948,
+    "got_lon": 8.693340833333334,
+    "got_city": "Frankfurt am Main",
+    "got_country": "DE",
+    "got_asn": 28753,
+    "got_as_org": "Leaseweb Deutschland GmbH",
+    "got_ptr": "mirror.fra1.de.leaseweb.net",
+    "got_anycast": false,
+    "precision_km": 5,
+    "error_km": 0.8702636431557723,
+    "duration_ms": 258,
+    "indicators": [
+      "PTR: mirror.fra1.de.leaseweb.net",
+      "DC/Cloud Site Token in PTR: FRA1 (Frankfurt)",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.6 km, ±5.0 km)",
+      "Cloud/Datacenter provider match: 'leaseweb'"
+    ]
+  },
+  {
+    "target": {
+      "id": "NL-LEASEWEB-AMS",
+      "name": "Leaseweb Amsterdam",
+      "ip": "5.79.108.33",
+      "city": "Amsterdam",
+      "country": "NL",
+      "lat": 52.3676,
+      "lon": 4.9041,
+      "category": "EU-DC",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 52.2989,
+    "got_lon": 4.9632,
+    "got_city": "Amsterdam",
+    "got_country": "NL",
+    "got_asn": 60781,
+    "got_as_org": "LeaseWeb Netherlands B.V.",
+    "got_facility": "LeaseWeb Amsterdam AMS-01 Datacenter",
+    "got_ptr": "mirror.ams1.nl.leaseweb.net",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 8.630272001943304,
+    "duration_ms": 216,
+    "indicators": [
+      "PTR: mirror.ams1.nl.leaseweb.net",
+      "IATA Metro Code in PTR: AMS (Amsterdam)",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.1 km, ±5.0 km)",
+      "Ground-Truth Facility: LeaseWeb Amsterdam AMS-01 Datacenter (±0.50 km)",
+      "Cloud/Datacenter provider match: 'leaseweb'"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-TELEFONICA-DNS",
+      "name": "Telefonica Espana RIMA Madrid",
+      "ip": "80.58.61.250",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "category": "ES-ISP",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.482714428571434,
+    "got_lon": -3.666758380952381,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 3352,
+    "got_as_org": "TELEFONICA DE ESPANA S.A.U.",
+    "got_ptr": "250.red-80-58-61.staticip.rima-tde.net",
+    "got_anycast": false,
+    "precision_km": 10.5,
+    "error_km": 7.971412982740433,
+    "duration_ms": 119,
+    "indicators": [
+      "PTR: 250.red-80-58-61.staticip.rima-tde.net",
+      "GeoIP Consensus: 3/3 sources agreed (spread 8.8 km, ±10.5 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-TELEFONICA-DNS2",
+      "name": "Telefonica Espana RIMA",
+      "ip": "80.58.61.254",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "category": "ES-ISP",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.482714428571434,
+    "got_lon": -3.666758380952381,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 3352,
+    "got_as_org": "TELEFONICA DE ESPANA S.A.U.",
+    "got_ptr": "254.red-80-58-61.staticip.rima-tde.net",
+    "got_anycast": false,
+    "precision_km": 10.5,
+    "error_km": 7.971412982740433,
+    "duration_ms": 120,
+    "indicators": [
+      "PTR: 254.red-80-58-61.staticip.rima-tde.net",
+      "GeoIP Consensus: 3/3 sources agreed (spread 8.8 km, ±10.5 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ES-REDIRIS",
+      "name": "RedIRIS Madrid (FTP)",
+      "ip": "130.206.1.5",
+      "city": "Madrid",
+      "country": "ES",
+      "lat": 40.4401,
+      "lon": -3.6889,
+      "category": "ES-Edu",
+      "is_anycast": false
+    },
+    "success": true,
+    "got_lat": 40.453,
+    "got_lon": -3.693,
+    "got_city": "Madrid",
+    "got_country": "ES",
+    "got_asn": 766,
+    "got_as_org": "RedIRIS Autonomous System",
+    "got_facility": "RedIRIS Centro de Operaciones de Red Central",
+    "got_ptr": "scsp-pre2.rediris.es",
+    "got_anycast": false,
+    "precision_km": 0.5,
+    "error_km": 1.4757762759458917,
+    "duration_ms": 145,
+    "indicators": [
+      "PTR: scsp-pre2.rediris.es",
+      "GeoIP Consensus: 2/3 sources agreed (spread 0.0 km, ±12.0 km)",
+      "Ground-Truth Facility: RedIRIS Centro de Operaciones de Red Central (±0.50 km)"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-CLOUDFLARE-1",
+      "name": "Cloudflare DNS 1.1.1.1",
+      "ip": "1.1.1.1",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": -27.46791766666667,
+    "got_lon": 153.02809438095238,
+    "got_city": "Brisbane",
+    "got_country": "AU",
+    "got_asn": 13335,
+    "got_as_org": "Cloudflare, Inc.",
+    "got_ptr": "one.one.one.one",
+    "got_anycast": true,
+    "precision_km": 50,
+    "error_km": 0,
+    "duration_ms": 487,
+    "indicators": [
+      "PTR: one.one.one.one",
+      "GeoIP Consensus: 2/2 sources agreed (spread 0.0 km, ±12.0 km)",
+      "BGP Anycast detected via ipinfo.io",
+      "Cloud/Datacenter provider match: 'cloudflare'"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-GOOGLE-8",
+      "name": "Google Public DNS 8.8.8.8",
+      "ip": "8.8.8.8",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 37.37407328571428,
+    "got_lon": -121.99057395238096,
+    "got_city": "Mountain View",
+    "got_country": "US",
+    "got_asn": 15169,
+    "got_as_org": "Google LLC",
+    "got_ptr": "dns.google",
+    "got_anycast": true,
+    "precision_km": 50,
+    "error_km": 0,
+    "duration_ms": 109,
+    "indicators": [
+      "PTR: dns.google",
+      "GeoIP Consensus: 2/3 sources agreed (spread 9.3 km, ±13.9 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-QUAD9",
+      "name": "Quad9 DNS 9.9.9.9",
+      "ip": "9.9.9.9",
+      "city": "Anycast",
+      "country": "CH",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 39.0437,
+    "got_lon": -77.4875,
+    "got_city": "Ashburn",
+    "got_country": "US",
+    "got_asn": 19281,
+    "got_as_org": "Quad9",
+    "got_ptr": "dns9.quad9.net",
+    "got_anycast": true,
+    "precision_km": 250,
+    "error_km": 0,
+    "duration_ms": 238,
+    "indicators": [
+      "PTR: dns9.quad9.net",
+      "GeoIP Single/Dispersed: 2 source(s) (±250.0 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-OPENDNS",
+      "name": "Cisco OpenDNS 208.67.222.222",
+      "ip": "208.67.222.222",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 37.37569304761905,
+    "got_lon": -121.9188661904762,
+    "got_city": "San Jose",
+    "got_country": "US",
+    "got_asn": 36692,
+    "got_as_org": "Cisco OpenDNS, LLC",
+    "got_ptr": "resolver1.opendns.com",
+    "got_anycast": true,
+    "precision_km": 50,
+    "error_km": 0,
+    "duration_ms": 2501,
+    "indicators": [
+      "PTR: resolver1.opendns.com",
+      "GeoIP Consensus: 2/3 sources agreed (spread 4.6 km, ±12.0 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-ROOT-A",
+      "name": "A-Root DNS Server",
+      "ip": "198.41.0.4",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 38.93365814285714,
+    "got_lon": -77.19599076190475,
+    "got_city": "Reston",
+    "got_country": "US",
+    "got_asn": 396549,
+    "got_as_org": "VeriSign Global Registry Services",
+    "got_ptr": "a.root-servers.net",
+    "got_anycast": true,
+    "precision_km": 50,
+    "error_km": 0,
+    "duration_ms": 222,
+    "indicators": [
+      "PTR: a.root-servers.net",
+      "GeoIP Consensus: 2/3 sources agreed (spread 14.5 km, ±21.7 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-ROOT-K",
+      "name": "K-Root DNS Server (RIPE)",
+      "ip": "193.0.14.129",
+      "city": "Anycast",
+      "country": "NL",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 52.37401333333334,
+    "got_lon": 4.889694333333333,
+    "got_city": "Amsterdam",
+    "got_country": "NL",
+    "got_asn": 25152,
+    "got_as_org": "Reseaux IP Europeens Network Coordination Centre (RIPE NCC)",
+    "got_ptr": "k.root-servers.net",
+    "got_anycast": true,
+    "precision_km": 50,
+    "error_km": 0,
+    "duration_ms": 218,
+    "indicators": [
+      "PTR: k.root-servers.net",
+      "GeoIP Consensus: 3/3 sources agreed (spread 1.1 km, ±5.0 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-ROOT-L",
+      "name": "L-Root DNS Server (ICANN)",
+      "ip": "199.7.83.42",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": 40.7143,
+    "got_lon": -74.006,
+    "got_city": "New York City",
+    "got_country": "US",
+    "got_asn": 20144,
+    "got_as_org": "ICANN",
+    "got_ptr": "l.root-servers.net",
+    "got_anycast": true,
+    "precision_km": 250,
+    "error_km": 0,
+    "duration_ms": 216,
+    "indicators": [
+      "PTR: l.root-servers.net",
+      "GeoIP Single/Dispersed: 3 source(s) (±250.0 km)",
+      "BGP Anycast detected via ipinfo.io"
+    ]
+  },
+  {
+    "target": {
+      "id": "ANY-CLOUDFLARE-2",
+      "name": "Cloudflare DNS 1.0.0.1",
+      "ip": "1.0.0.1",
+      "city": "Anycast",
+      "country": "US",
+      "lat": 0,
+      "lon": 0,
+      "category": "Anycast",
+      "is_anycast": true
+    },
+    "success": true,
+    "got_lat": -33.8678,
+    "got_lon": 151.2073,
+    "got_city": "Sydney",
+    "got_country": "AU",
+    "got_asn": 13335,
+    "got_as_org": "Cloudflare, Inc.",
+    "got_ptr": "one.one.one.one",
+    "got_anycast": true,
+    "precision_km": 250,
+    "error_km": 0,
+    "duration_ms": 242,
+    "indicators": [
+      "PTR: one.one.one.one",
+      "GeoIP Single/Dispersed: 2 source(s) (±250.0 km)",
+      "BGP Anycast detected via ipinfo.io",
+      "Cloud/Datacenter provider match: 'cloudflare'"
+    ]
+  }
+]
