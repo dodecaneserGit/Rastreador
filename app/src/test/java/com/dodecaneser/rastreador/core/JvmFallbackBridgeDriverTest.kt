@@ -32,11 +32,14 @@ class JvmFallbackBridgeDriverTest {
         val env = json.decodeFromString<BridgeEnvelope<BgpAsnResult>>(rawJson)
         assertTrue(env.success)
         assertNotNull(env.data)
-        assertEquals("147.96.1.1", env.data?.ip)
-        assertEquals(766, env.data?.asn)
-        assertEquals("Universidad Complutense de Madrid", env.data?.asOrg)
-        assertEquals("Madrid", env.data?.city)
-        assertEquals("ES", env.data?.country)
+        val data = env.data!!
+        assertEquals("147.96.1.1", data.ip)
+        assertEquals(766, data.asn)
+        assertEquals("Madrid", data.city)
+        assertEquals("ES", data.countryCode)
+        val distToUcm = driver.calculateHaversineDistance(data.latitude, data.longitude, 40.4489, -3.7297)
+        assertTrue("147.96.1.1 should resolve near UCM Madrid (got $distToUcm km)", distToUcm < 15.0)
+        assertTrue("resolutionMethod should be populated", data.resolutionMethod.isNotBlank())
     }
 
     @Test

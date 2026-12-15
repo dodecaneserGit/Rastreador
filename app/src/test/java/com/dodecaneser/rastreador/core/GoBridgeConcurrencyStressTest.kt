@@ -42,7 +42,7 @@ class GoBridgeConcurrencyStressTest {
                     try {
                         when (id % 5) {
                             0 -> {
-                                val res = bridge.queryBgpAsn("147.96.1.${(id % 250) + 1}", timeoutSec = 5)
+                                val res = bridge.queryBgpAsn("10.0.1.${(id % 250) + 1}", timeoutSec = 5)
                                 if (res.isSuccess) {
                                     successCount.incrementAndGet()
                                     resultsMap[id] = res.getOrThrow()
@@ -51,7 +51,7 @@ class GoBridgeConcurrencyStressTest {
                                 }
                             }
                             1 -> {
-                                val res = bridge.performMultilateration("147.96.1.${(id % 250) + 1}", timeoutSec = 5)
+                                val res = bridge.performMultilateration("10.0.1.${(id % 250) + 1}", timeoutSec = 5)
                                 if (res.isSuccess) {
                                     successCount.incrementAndGet()
                                     resultsMap[id] = res.getOrThrow()
@@ -61,7 +61,7 @@ class GoBridgeConcurrencyStressTest {
                             }
                             2 -> {
                                 val beacons = listOf(
-                                    WiFiBeaconScan("00:11:22:33:44:${(id % 90) + 10}", "AP-$id", -50 - (id % 30), 2412, 1, 20, "[WPA2]")
+                                    WiFiBeaconScan("00:11:22:33:44:${(id % 90) + 10}", "AP-$id", -50 - (id % 30), 2412, 1, 20, "[WPA2]", lat = 40.4168, lon = -3.7038)
                                 )
                                 val res = bridge.triangulateWiFi(beacons, timeoutSec = 5)
                                 if (res.isSuccess) {
@@ -72,7 +72,7 @@ class GoBridgeConcurrencyStressTest {
                                 }
                             }
                             3 -> {
-                                val res = bridge.analyzeIpId("147.96.1.${(id % 250) + 1}", timeoutSec = 5)
+                                val res = bridge.analyzeIpId("10.0.1.${(id % 250) + 1}", timeoutSec = 5)
                                 if (res.isSuccess) {
                                     successCount.incrementAndGet()
                                     resultsMap[id] = res.getOrThrow()
@@ -212,7 +212,7 @@ class GoBridgeConcurrencyStressTest {
         // Driver where even IDs take 1500ms (timeout) and odd IDs take 50ms (fast success)
         val asymmetricDriver = object : NativeBridgeDriver by JvmFallbackBridgeDriver() {
             override fun queryBgpAsnJson(jsonRequest: String): String {
-                if (jsonRequest.contains("147.96.1.even")) {
+                if (jsonRequest.contains("10.0.1.even")) {
                     Thread.sleep(1500)
                 } else {
                     Thread.sleep(50)
@@ -230,7 +230,7 @@ class GoBridgeConcurrencyStressTest {
             val jobs = (1..40).map { i ->
                 launch(Dispatchers.Default) {
                     val isEven = (i % 2 == 0)
-                    val ip = if (isEven) "147.96.1.even" else "147.96.1.odd"
+                    val ip = if (isEven) "10.0.1.even" else "10.0.1.odd"
                     val res = bridge.queryBgpAsn(ip, timeoutSec = 1)
 
                     if (isEven) {
@@ -284,7 +284,7 @@ class GoBridgeConcurrencyStressTest {
                 val jobs = (0 until batchSize).map { idx ->
                     val callId = batch * batchSize + idx
                     launch(Dispatchers.Default) {
-                        val res = bridge.queryBgpAsn("147.96.1.${(callId % 200) + 1}", timeoutSec = 5)
+                        val res = bridge.queryBgpAsn("10.0.1.${(callId % 200) + 1}", timeoutSec = 5)
                         if (res.isSuccess) {
                             counter.incrementAndGet()
                         }

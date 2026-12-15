@@ -11,23 +11,23 @@ import androidx.compose.ui.unit.dp
 import com.dodecaneser.rastreador.ui.theme.CyberColors
 
 /**
- * tacticalHudFrame: Draws tactical corner brackets (┌ ┐ └ ┘), bounding borders,
- * and optional CRT scanlines over any Composable container.
+ * tacticalHudFrame: Draws crisp tactical corner brackets (┌ ┐ └ ┘) and subtle bounding border
+ * over any Composable container.
  */
 fun Modifier.tacticalHudFrame(
-    borderColor: Color = CyberColors.CyberCyan,
+    borderColor: Color = CyberColors.TacticalCrimson,
     cornerLength: Dp = 12.dp,
     strokeWidth: Dp = 1.5.dp,
     showScanlines: Boolean = false
 ): Modifier = this.drawWithContent {
-    drawContent() // Render child content
+    drawContent()
 
     val w = size.width
     val h = size.height
     val cl = cornerLength.toPx().coerceAtMost(minOf(w, h) / 2f)
     val sw = strokeWidth.toPx()
 
-    // 1. Subtle bounding box border
+    // Subtle bounding box border
     drawRect(
         color = borderColor.copy(alpha = 0.25f),
         topLeft = Offset.Zero,
@@ -35,24 +35,19 @@ fun Modifier.tacticalHudFrame(
         style = Stroke(width = sw * 0.5f)
     )
 
-    // 2. High-intensity tactical corner brackets (┌ ┐ └ ┘)
-    // Top-Left ┌
+    // Tactical corner brackets (┌ ┐ └ ┘)
     drawLine(borderColor, Offset(0f, 0f), Offset(cl, 0f), strokeWidth = sw)
     drawLine(borderColor, Offset(0f, 0f), Offset(0f, cl), strokeWidth = sw)
 
-    // Top-Right ┐
     drawLine(borderColor, Offset(w, 0f), Offset(w - cl, 0f), strokeWidth = sw)
     drawLine(borderColor, Offset(w, 0f), Offset(w, cl), strokeWidth = sw)
 
-    // Bottom-Left └
     drawLine(borderColor, Offset(0f, h), Offset(cl, h), strokeWidth = sw)
     drawLine(borderColor, Offset(0f, h), Offset(0f, h - cl), strokeWidth = sw)
 
-    // Bottom-Right ┘
     drawLine(borderColor, Offset(w, h), Offset(w - cl, h), strokeWidth = sw)
     drawLine(borderColor, Offset(w, h), Offset(w, h - cl), strokeWidth = sw)
 
-    // 3. Optional CRT scanlines
     if (showScanlines) {
         var y = 0f
         while (y < h) {

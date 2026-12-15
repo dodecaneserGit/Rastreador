@@ -26,5 +26,9 @@ data class BgpAsnResult(
     @SerialName("confidence") val confidence: String = "HIGH",
     @SerialName("precision_km") val precisionKm: Double = 0.0,
     @SerialName("detected_airport_code") val airportCode: String = "",
-    @SerialName("indicators") val indicators: List<String> = emptyList()
+    @SerialName("indicators") val indicators: List<String> = emptyList(),
+    @SerialName("resolution_method") val resolutionMethod: String = "",
+    @SerialName("sources_agreed") val sourcesAgreed: Int = 0,
+    @SerialName("source_spread_km") val sourceSpreadKm: Double = 0.0,
+    @SerialName("geo_sources") val geoSources: List<GeoSourceVote> = emptyList()
 )

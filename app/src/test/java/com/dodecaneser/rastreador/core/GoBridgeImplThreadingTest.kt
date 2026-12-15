@@ -20,7 +20,8 @@ class GoBridgeImplThreadingTest {
         assertNotNull(data)
         assertEquals("147.96.1.1", data?.ip)
         assertEquals(766, data?.asn)
-        assertEquals("Universidad Complutense de Madrid", data?.asOrg)
+        assertEquals("Madrid", data?.city)
+        assertTrue("asOrg must not be blank", data?.asOrg?.isNotBlank() == true)
     }
 
     @Test
@@ -121,7 +122,7 @@ class GoBridgeImplThreadingTest {
 
         val jobs = (1..20).map { i ->
             async(Dispatchers.Default) {
-                val res = bridge.queryBgpAsn("147.96.1.$i", timeoutSec = 5)
+                val res = bridge.queryBgpAsn("10.0.1.$i", timeoutSec = 5)
                 if (res.isSuccess) {
                     counter.incrementAndGet()
                 }

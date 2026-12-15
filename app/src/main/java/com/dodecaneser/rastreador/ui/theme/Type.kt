@@ -7,78 +7,78 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 /**
- * CyberTypography: Monospaced typography hierarchy ensuring tabular alignment
- * and preventing layout jitter during real-time telemetry streaming.
+ * CyberTypography: Crisp monospaced tactical typography hierarchy with high-contrast
+ * white/slate colors for tabular alignment and readable field telemetry.
  */
 val CyberTypography = Typography(
     displayLarge = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Bold,
-        fontSize = 26.sp,
-        letterSpacing = 1.5.sp,
-        color = CyberColors.CyberCyan
+        fontSize = 24.sp,
+        letterSpacing = 0.6.sp,
+        color = CyberColors.PureWhite
     ),
     displayMedium = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Bold,
-        fontSize = 20.sp,
-        letterSpacing = 1.2.sp,
-        color = CyberColors.TextPrimary
+        fontSize = 19.sp,
+        letterSpacing = 0.4.sp,
+        color = CyberColors.PureWhite
     ),
     titleLarge = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Bold,
-        fontSize = 18.sp,
-        letterSpacing = 1.0.sp,
-        color = CyberColors.CyberCyan
+        fontSize = 17.sp,
+        letterSpacing = 0.3.sp,
+        color = CyberColors.PureWhite
     ),
     titleMedium = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.SemiBold,
         fontSize = 15.sp,
-        letterSpacing = 0.8.sp,
+        letterSpacing = 0.2.sp,
         color = CyberColors.TextPrimary
     ),
     bodyLarge = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Normal,
         fontSize = 14.sp,
-        letterSpacing = 0.5.sp,
+        lineHeight = 20.sp,
         color = CyberColors.TextPrimary
     ),
     bodyMedium = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Normal,
-        fontSize = 12.sp,
-        letterSpacing = 0.4.sp,
+        fontSize = 13.sp,
+        lineHeight = 18.sp,
         color = CyberColors.TextSecondary
     ),
     bodySmall = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Normal,
         fontSize = 11.sp,
-        letterSpacing = 0.3.sp,
+        lineHeight = 16.sp,
         color = CyberColors.TextMuted
     ),
     labelLarge = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Bold,
         fontSize = 13.sp,
-        letterSpacing = 1.0.sp,
-        color = CyberColors.MatrixGreen
+        letterSpacing = 0.5.sp,
+        color = CyberColors.PureWhite
     ),
     labelMedium = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.SemiBold,
-        fontSize = 11.sp,
-        letterSpacing = 0.8.sp,
-        color = CyberColors.CyberCyan
+        fontSize = 12.sp,
+        letterSpacing = 0.3.sp,
+        color = CyberColors.TextPrimary
     ),
     labelSmall = TextStyle(
         fontFamily = FontFamily.Monospace,
         fontWeight = FontWeight.Bold,
-        fontSize = 9.sp,
-        letterSpacing = 1.2.sp,
-        color = CyberColors.MatrixGreen
+        fontSize = 10.sp,
+        letterSpacing = 0.6.sp,
+        color = CyberColors.TextSecondary
     )
 )
